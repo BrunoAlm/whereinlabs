@@ -6,7 +6,96 @@
   "category": [],
   "items": [
     {
-      "title": "It looks like GTA 6's Jason and Mandy might have had a history after all",
+      "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>Hello Games has confirmed that its procedurally generated space sim, <a href=\"https://www.eurogamer.net/games/no-mans-sky\">No Man's Sky</a>, is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new Quick Spectral Super Resolution (QSSR) tech.</p> <p><a href=\"https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+      "author": {
+        "$text": "Vikki Blake",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1795888950000,
+      "created": 1795888950000,
+      "category": [
+        "505 Games",
+        "Action Adventure",
+        "Android",
+        "Arcade",
+        "First person",
+        "graphics",
+        "Hello Games",
+        "Indie",
+        "iOS",
+        "Mac",
+        "Meta Quest",
+        "Multiplayer Competitive",
+        "Multiplayer Cooperative",
+        "Nintendo Switch",
+        "Nintendo Switch 2",
+        "No Man's Sky",
+        "PC",
+        "PlayStation VR2",
+        "PS4",
+        "PS5",
+        "PSSR",
+        "RPG",
+        "Science Fiction",
+        "Simulation",
+        "Single Player",
+        "Sony PlayStation",
+        "Third person",
+        "Virtual Reality",
+        "Xbox One",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
+      "title": "Call of Duty movie will \"probably\" feature Captain Price",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/cod-modern-warfare-4-captain-price.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Captain Price will \"probably\" pop up in the upcoming Call of Duty film.</p> <p><a href=\"https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
+      "author": {
+        "$text": "Vikki Blake",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1795883620000,
+      "created": 1795883620000,
+      "category": [
+        "Activision",
+        "FPS",
+        "Nintendo Switch 2",
+        "PC",
+        "PS5",
+        "Shooter",
+        "Video Game Adaptation",
+        "Videogame movies",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/cod-modern-warfare-4-captain-price.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/cod-modern-warfare-4-captain-price.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
+      "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
       "description": "<img src=\"https://assetsio.gnwcdn.com/gta-6-pipework-meeting-mandy.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p><strong>Warning: spoilers for GTA 6 follow.</strong></p> <p><a href=\"https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue\">Read more</a></p>",
       "link": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
       "author": {
@@ -970,7 +1059,7 @@
     },
     {
       "title": "Ubisoft reportedly goes all in on company-wide generative-AI use, and if developers don't want to use it, they have to explain why in detail",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2025-01-27-152746.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>Ubisoft is clearly serious about implementing generative-AI deeply into the game development process. The French publisher now expects teams pitching new project ideas to be prepared to explain how gen-AI will help with developing the game.Teams who don't want to use gen-AI will need to clearly justify their reasoning to the higher-ups.</p> <p><a href=\"https://www.eurogamer.net/ubisoft-reportedly-goes-all-in-on-company-wide-generative-ai-use-and-if-developers-dont-want-to-use-it-they-have-to-explain-why-in-detail\">Read more</a></p>",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2025-01-27-152746.png?width=690&quality=85&format=jpg&auto=webp\" /> <p><strong>UPDATE 28th NOVEMBER 2026:</strong> Ubisoft has provided a statement to press about Vertical Slice's reporting, insisting its staff are not \"required\" to use Gen AI.</p> <p><a href=\"https://www.eurogamer.net/ubisoft-reportedly-goes-all-in-on-company-wide-generative-ai-use-and-if-developers-dont-want-to-use-it-they-have-to-explain-why-in-detail\">Read more</a></p>",
       "link": "https://www.eurogamer.net/ubisoft-reportedly-goes-all-in-on-company-wide-generative-ai-use-and-if-developers-dont-want-to-use-it-they-have-to-explain-why-in-detail",
       "author": {
         "$text": "Sherif Saed",
@@ -4091,84 +4180,6 @@
         "thumbnail": {
           "medium": "image",
           "url": "https://assetsio.gnwcdn.com/GTA_6_Cheats_10.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "GameStop CEO slams 'code-in-a-box' games in the wake of GTA 6's discless release",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/gta-6-money.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Ryan Cohen, CEO of GameStop - the self-proclaimed \"world's largest retail gaming and trade-in destination\" - is not happy with the emerging trend of games releasing without discs. Per the CEO, the industry's move away from physical games and towards a digital-only future is harmful to both consumers and businesses.</p> <p><a href=\"https://www.eurogamer.net/gta-6-discless-release-code-in-a-box-gamestop-ceo\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/gta-6-discless-release-code-in-a-box-gamestop-ceo",
-      "author": {
-        "$text": "Dom Peppiatt",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1795093410000,
-      "created": 1795093410000,
-      "category": [
-        "Action Adventure",
-        "First person",
-        "Full product",
-        "Grand Theft Auto 6",
-        "Modern Day",
-        "Multiplayer Competitive",
-        "Multiplayer Cooperative",
-        "Open World",
-        "PS5",
-        "Racing",
-        "Rockstar Games",
-        "Rockstar North",
-        "Shooter",
-        "Shooter: Third Person",
-        "Single Player",
-        "Take-Two Interactive",
-        "Third person",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/gta-6-money.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/gta-6-money.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "The hunt for World of Warcraft: Forever secrets continue with the discovery of an elusive pet",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/Template-w-shadow%2C-blue%2C-split%2C-switch-2-(1).jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>The search for secrets in World of Warcraft: Forever continues ever onwards, with a new breakthrough coming to light in recent days. The latest discovery? An elusive new cat that can be tamed by hunters in one of the game's new zones.</p> <p><a href=\"https://www.eurogamer.net/world-of-warcraft-forever-secret-hunter-pet-green-cat\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/world-of-warcraft-forever-secret-hunter-pet-green-cat",
-      "author": {
-        "$text": "Connor Makar",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1795091700000,
-      "created": 1795091700000,
-      "category": [
-        "Blizzard Entertainment",
-        "First person",
-        "Mac",
-        "MMO",
-        "MMORPG",
-        "Multiplayer Competitive",
-        "PC",
-        "RPG",
-        "Third person",
-        "World of Warcraft: Forever"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/Template-w-shadow%2C-blue%2C-split%2C-switch-2-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/Template-w-shadow%2C-blue%2C-split%2C-switch-2-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
         }
       }
     }
