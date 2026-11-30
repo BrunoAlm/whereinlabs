@@ -2,6 +2,19 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1850460852997995",
+        "title": "PUBG: Battlegrounds получит аналог режима с бомбой из Counter-Strike 2",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852997995",
+        "is_external_url": true,
+        "author": "",
+        "contents": "<img src=\"https://i.playground.ru/e/3IOhWgwTiwO2ZzCMNeZflw.jpeg\"/>\n              <br />\n                                                                                <p>Студия Krafton показала анонсирующий ролик нового режима Demolition для PUBG: Battlegrounds, который заимствует правила классического сценария с закладкой бомбы из Counter-Strike 2. На ПК обновление выйдет 2 декабря 2026 года, а консольные игроки получат к нему доступ 10 декабря.</p>                                                        <p>Сражения в Demolition будут проходить в формате «пять на пять» с видом исключительно от первого лица. Матч делится на раунды, и для общей победы коллективу потребуется взять семь из них.</p>                                                        <p>Перед началом каждого раунда участники смогут приобретать необходимое вооружение и экипировку. В арсенал войдут различные виды пистолетов, штурмовых винтовок, гранат и дополнительного снаряжения.</p>                                                        <p>Цель атакующей стороны — заложить особый заряд, получивший в мире PUBG название «реактор». Задача обороняющейся команды — не дать противникам активировать это устройство.</p>                                                        <p>В итоге Demolition совместит привычную баллистику и стрельбу PUBG: Battlegrounds с ключевыми особенностями Counter-Strike 2: экономикой закупок, разделением на атаку и защиту, а также игрой по раундам.</p>",
+        "feedlabel": "PlayGround.ru - официальная группа",
+        "date": 1796025036,
+        "feedname": "PlayGround.ru - официальная группа",
+        "feed_type": 0,
+        "appid": 578080
+      },
+      {
         "gid": "1850460852986232",
         "title": "PGC 2026: Grand Finals Tickets on Sale!",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852986232",
@@ -44,19 +57,6 @@
         ]
       },
       {
-        "gid": "1850460852983751",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://store.steampowered.com/news/295560/",
-        "is_external_url": false,
-        "author": "Valve",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed clients not respawning when killed<br></ul>",
-        "feedlabel": "Product Update",
-        "date": 1795661820,
-        "feedname": "steam_updates",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
         "gid": "1850460852983763",
         "title": "Team Fortress 2 Update Released",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1850460852983763",
@@ -66,6 +66,19 @@
         "feedlabel": "TF2 Blog",
         "date": 1795661820,
         "feedname": "tf2_blog",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1850460852983751",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://store.steampowered.com/news/295560/",
+        "is_external_url": false,
+        "author": "Valve",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed clients not respawning when killed<br></ul>",
+        "feedlabel": "Product Update",
+        "date": 1795661820,
+        "feedname": "steam_updates",
         "feed_type": 0,
         "appid": 440
       },
@@ -86,15 +99,15 @@
         ]
       },
       {
-        "gid": "1850460852983579",
+        "gid": "1850460852983581",
         "title": "Team Fortress 2 Update Released",
-        "url": "https://store.steampowered.com/news/295555/",
-        "is_external_url": false,
-        "author": "Valve",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>For mod developers: Updated Rubikon<br></ul>",
-        "feedlabel": "Product Update",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1850460852983581",
+        "is_external_url": true,
+        "author": "",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>For mod developers: Updated Rubikon\n</ul>",
+        "feedlabel": "TF2 Blog",
         "date": 1795655340,
-        "feedname": "steam_updates",
+        "feedname": "tf2_blog",
         "feed_type": 0,
         "appid": 440
       },
@@ -181,19 +194,6 @@
         "contents": "[p][img src=\"{STEAM_CLAN_IMAGE}/27971017/71227d56bb298a5e4218863b51d209c2e615cf2e.png\"][/img]College PUBG competitors, get your squads ready—[b]PlayVS and KRAFTON are teaming up once again to bring back PUBG College Royale for the Fall 2026 season![/b][/p][p]This free-to-compete event is open to all college students in the U.S. and Canada. [u][url=\"https://pcl.gg/pages/pubg-college-royale\"]Sign up today before the first Qualifier on October 25[/url][/u]. [/p][p]Below is everything you need to know about the upcoming season and how to get involved.[/p][h3][b]What’s at Stake?[/b][/h3][p]We’re leveling up the rewards this season! Top-placing teams will compete for a share of [b]$15,000 in scholarship awards[/b], and on top of that, participants will have the opportunity to earn [b]G-COIN, in-game items, and more[/b] just for competing![/p][h3][b]Tournament Format[/b][/h3][p]The tournament structure is designed to give teams multiple opportunities to stack up points and secure a spot in the championship:[/p][list][*][p][b]Three Open Qualifiers:[/b] Teams will compete across three separate open qualifier events. Each Open Qualifier consists of a 5-match series.[/p][/*][*][p][b]Cumulative Leaderboard:[/b] Teams earn points based on their placement and performance in each Open Qualifier. Results are tracked on a leaderboard where points accumulate across all three opens.[/p][/*][*][p][b]The Top 16 Reach the Finals:[/b] The top 16 teams on the leaderboard will advance to the PUBG College Royale Finals. There, they will battle it out across 5 final matches live on stream to be crowned the Fall 2026 Champions and claim their share of the $15k prize pool![/p][/*][/list][h3][b]Fall 2026 Schedule[/b][/h3][p]Mark your calendars![/p][list][*][p][b]Registration Opens:[/b] Thursday, September 17[/p][/*][*][p][b]Open #1:[/b] Sunday, October 25[/p][list][*][p]Register for free [u][url=\"https://esports.pcl.gg/seasons/f1860374-6d61-4e93-a46b-037db17aae58\"]HERE[/url][/u] [/p][/*][/list][/*][*][p][b]Open #2:[/b] Sunday, November 1[/p][list][*][p]Register for free [u][url=\"https://esports.pcl.gg/seasons/a6310e72-8498-4bdd-87cc-1370dcd6dfee\"]HERE[/url][/u] [/p][/*][/list][/*][*][p][b]Open #3:[/b] Sunday, November 8[/p][list][*][p]Regiser for free [u][url=\"https://esports.pcl.gg/seasons/8461148c-f811-41ce-b551-44cefb86072b\"]HERE[/url][/u] [/p][/*][/list][/*][*][p][b]Finals (Live Streamed):[/b] Sunday, November 22[/p][/*][/list][p]Matches get underway at [b]3:00 PM ET / 12:00 PM PT[/b] each day.[/p][h3][b]Ready to Drop In?[/b][/h3][p]Registration is officially [b]OPEN[/b]! Assemble your roster, lock in your strategies, and prepare to represent your school.[/p][p]For full eligibility details, rulebooks, and registration links, visit [url=\"https://pcl.gg/pages/pubg-college-royale\"]pcl.gg/pages/pubg-college-royale[/url][/p]",
         "feedlabel": "Community Announcements",
         "date": 1795377951,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 578080
-      },
-      {
-        "gid": "1849827110431067",
-        "title": "PUBG x IVE Collaboration Model Improvements",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110431067",
-        "is_external_url": true,
-        "author": "[****] UZI",
-        "contents": "[p][img src=\"{STEAM_CLAN_IMAGE}/27971017/0a019af64dabf65816a4aeed62a864e810d6ac2f.jpg\"][/img][/p][h2][url=\"https://pubg.com/news/11414\"]Read the full announcement here![/url][/h2]",
-        "feedlabel": "Community Announcements",
-        "date": 1795158030,
         "feedname": "steam_community_announcements",
         "feed_type": 1,
         "appid": 578080
