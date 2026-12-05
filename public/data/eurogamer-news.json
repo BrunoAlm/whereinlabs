@@ -6,6 +6,44 @@
   "category": [],
   "items": [
     {
+      "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/crusader-kings-iii\">Crusader Kings 3</a>'s Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director Alexander Oltner has now said the scenes in question were handled by him, they're being removed, and the studio is making sure future updates are reviewed by several developers.</p> <p><a href=\"https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+      "author": {
+        "$text": "Kaan Serin",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1796414930000,
+      "created": 1796414930000,
+      "category": [
+        "Bird view / Isometric",
+        "Crusader Kings III",
+        "Mac",
+        "Multiplayer Competitive",
+        "Paradox Interactive",
+        "PC",
+        "PS5",
+        "RPG",
+        "Simulation",
+        "Single Player",
+        "Strategy",
+        "Text",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
       "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
       "description": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p><a href=\"https://www.eurogamer.net/gta-6-walkthrough\">GTA 6</a> players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity.</p> <p><a href=\"https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame\">Read more</a></p>",
       "link": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
@@ -4040,50 +4078,6 @@
         "thumbnail": {
           "medium": "image",
           "url": "https://assetsio.gnwcdn.com/exoprimal-header_LnCNkXk.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Performance analysis reveals GTA 6 has a more stable frame-rate on Xbox Series X compared to PlayStation 5",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/GTA_6_Mission_List_4.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>If you don't own a <a href=\"https://www.eurogamer.net/topics/ps5-pro\">PlayStation 5 Pro</a>, the best way to play <a href=\"https://www.eurogamer.net/gta-6-walkthrough\">Grand Theft Auto 6</a> is reportedly on Xbox Series X. That's according to new performance analysis, which shows Microsoft's console is more consistent at maintaining the game's 30fps frame-rate target than the base PS5.</p> <p><a href=\"https://www.eurogamer.net/grand-theft-auto-6-frame-rate-xbox-series-x-ps5\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/grand-theft-auto-6-frame-rate-xbox-series-x-ps5",
-      "author": {
-        "$text": "Sherif Saed",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1795598110000,
-      "created": 1795598110000,
-      "category": [
-        "Action Adventure",
-        "First person",
-        "Full product",
-        "Grand Theft Auto 6",
-        "Modern Day",
-        "Multiplayer Competitive",
-        "Multiplayer Cooperative",
-        "Open World",
-        "PS5",
-        "PS5 Pro",
-        "Racing",
-        "Rockstar Games",
-        "Rockstar North",
-        "Shooter",
-        "Shooter: Third Person",
-        "Single Player",
-        "Take-Two Interactive",
-        "Third person",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/GTA_6_Mission_List_4.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/GTA_6_Mission_List_4.jpg?width=690&quality=85&format=jpg&auto=webp"
         }
       }
     }
