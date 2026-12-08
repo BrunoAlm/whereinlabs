@@ -2,6 +2,19 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1851095567592272",
+        "title": "Playoffs at the PGL Singapore Major",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592272",
+        "is_external_url": true,
+        "author": "COMPLEX",
+        "contents": "[img]https://clan.fastly.steamstatic.com/images/3381077/337a1000a0f1527221309a0505207d3b464f07de.png[/img]\n\nThe Playoffs of the PGL Major Singapore 2026 are upon us, and eight teams have advanced to Singapore Indoor Stadium to compete for a Major Championship. \n\nIn Stage III, FURIA and FUT advanced with perfect records, finishing 3-0. G2 Esports, Vitality, and The One advanced at 3-1, and Ninjas in Pyjamas, Natus Vincere, and Team Spirit were the last three teams in with 3-2 records.\n\nStage III standings set up the following Quarterfinals matchups, which take place on December 10th and 11th:\n[list]\n[*] G2 Esports vs. Ninjas in Pyjamas (December 10th, 17:00 SGT) \n[*] FUT vs. Natus Vincere (December 10th, 20:00 SGT) \n[*] Vitality vs. The One (December 11th, 17:00 SGT)\n[*] FURIA vs. Team Spirit (December 11th, 20:00 SGT)\n[/list]\nThe Semifinals and Grand Finals take place December 12th and 13th respectively.\n\nAs the Playoffs approach, don’t forget to make and save your picks for the Pick'Em Challenge. As with previous Majors, all Playoff picks must be submitted prior to the start of the first Playoff match.\n\nTeam and player autograph stickers are available in the Major Shop, with 50% of the proceeds going to the players, teams and tournament organizer, and revenue shared based on a team's initial seed and final placement.\n\nWho will win the final Major of 2026? Tune in Thursday to find out, and good luck to the eight remaining teams!\n",
+        "feedlabel": "Community Announcements",
+        "date": 1796750502,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 730
+      },
+      {
         "gid": "1851095567589435",
         "title": "Dota 2 Update - 12/7/2026",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589435",
@@ -323,22 +336,6 @@
         "feedname": "PlayGround.ru - официальная группа",
         "feed_type": 0,
         "appid": 730
-      },
-      {
-        "gid": "1849827110421976",
-        "title": "Counter-Strike 2 Update",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976",
-        "is_external_url": true,
-        "author": "Mr. Mario Kart",
-        "contents": "[ SINGAPORE 2026 MAJOR ][list]\n[*] The PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more.\n[*] Purchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you can upgrade your coin and earn rewards by playing the Pick'Em Challenge. Additionally, you will show up on the Active Pass Leaderboard where you can compare your Pick'Em Challenge performance to your friends.[/list]\n[ MAPS ][list]\n[*] Added Cobblestone map to official Casual, Competitive, Wingman, Retakes, and Deathmatch matchmaking.\n[*] Removed Boulder, Fachwerk, and Shelter from official matchmaking pool.[/list]\n[ MUSIC ][list]\n[*] Added 8 new music kits from Monstercat.[/list]\n[ ANIMATION ][list]\n[*] Fixed head dipping too low at extreme aim angles.\n[*] Restored T-side lowered aim pose.[/list]\n[ MISC ][list]\n[*] Fixed a case of defuse kits not getting correctly granted in Retakes.\n[*] Fixed T-side bots to attack CTs who try to defuse the bomb.\n[*] Added custom processing for fire effects on ground materials to apply hardening to metal surfaces, to melt snow, and so on.\n[*] Added \"health_c4_preview\" output value in player_state objects for Game State Integration.\n[*] Added MVP Anthem preview button when inspecting Music Kits in the in-game store.[/list]",
-        "feedlabel": "Community Announcements",
-        "date": 1794958807,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 730,
-        "tags": [
-          "patchnotes"
-        ]
       },
       {
         "gid": "1849458702693904",
