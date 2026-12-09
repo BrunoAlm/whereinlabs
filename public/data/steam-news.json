@@ -2,6 +2,90 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1851729137108504",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137108504",
+        "is_external_url": true,
+        "author": "erics",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n[list]\n[*]Security fixes for Mann vs. Machine\n[/list]\n",
+        "feedlabel": "Community Announcements",
+        "date": 1796776477,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 440,
+        "tags": [
+          "patchnotes"
+        ]
+      },
+      {
+        "gid": "1851729137108506",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://store.steampowered.com/news/298076/",
+        "is_external_url": false,
+        "author": "Valve",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Security fixes for Mann vs. Machine<br></ul>",
+        "feedlabel": "Product Update",
+        "date": 1796776440,
+        "feedname": "steam_updates",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1851729137108509",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1851729137108509",
+        "is_external_url": true,
+        "author": "",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>Security fixes for Mann vs. Machine\n</ul>",
+        "feedlabel": "TF2 Blog",
+        "date": 1796776440,
+        "feedname": "tf2_blog",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1851729137108401",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137108401",
+        "is_external_url": true,
+        "author": "EricS",
+        "contents": "[img]{STEAM_CLAN_LOC_IMAGE}/554111/4847ca157ba3cb0333d18321d9ae3a2b0b51b6e5.png[/img]\n\nAn update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n\n[b]Happy Smissmas 2026![/b]\n[list]\n[*]All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries.\n[*]Featuring 5 new community maps: Permafrost, Sawtooth, Outpost, Fjord, and Snowbank\n[*]Added the Winter 2026 Cosmetic Case[list]\n[*]Contains 23 new community-contributed items\n[*]The Festivizer can be found as a bonus drop when opening the case[/list]\n[*]Added 3 new community-contributed taunts to the Mann Co. Store[list]\n[*]Taunt: No Sweat!\n[*]Taunt: Tex Support\n[*]Taunt: Get Well Soon[/list]\n[*]Added 16 new community-created Unusual effects[list]\n[*]7 new effects for Unusual hats\n[*]9 new effects for Unusual taunts[/list]\n[*]Added lots of weapons to the list that can be Festivized (community-created changes!)\n[*]All cosmetic and taunt cases will grant Smissmas 2026 Unusual effects instead of their normal Unusual effects during the event. This does not include crates.\n[*]Mann Co. Store winter sale!\n[*]Smissmas runs through January 7th, 2027\n[/list]\n[b]General[/b]\n[list]\n[*]Security and stability improvements\n[*]Added Festivizer Support for weapons that change their models (community fix from Piogre)\n[*]Added support to \"Inspect Item\" from Backpack for Sappers, Construction PDA, Disguise (community fix from Piogre)\n[*]Fixed missing BLU skin for the Bird's Eye Viewer\n[*]Fixed client crash related to the Scout's Grand Slam taunt attack (community fix from fooberticus)\n[*]Fixed Exorcism not working properly for the Stickybomb launcher and Ullapool Caber's explosion kills (community fix from FrozenDragon)\n[*]Fixed jiggle bone inconsistency for the Florida LAN 2014 medals (community fix from Chickenman)\n[*]Fixed missing smoke effect for The Bolted Bombardier, The Scoper's Smoke, The Horned Honcho, and Minnesota Slick items (community fix from Chickenman)\n[*]Fixed inconsistent VMT parameters for The Finder's Fee and The Holiday Headcase (community fix from DiskIntegrity)\n[*]Fixed inconsistent VMT parameters for BLU team zombie Demoman (community fix from Chickenman)\n[*]Fixed The Holiday Punch's VMTs lacking support for crit & minicrit glows (community fix from Whurrhurr)\n[*]Fixed the Voodoo-Cursed Spy Soul eyes not glowing when the player is Übercharged\n[*]Fixed Strangle Wrangler not tracking Dominations\n[*]Fixed the \"Health\" material proxy not working on cosmetics\n[*]Fixed Festivizer not attaching to jigglebones correctly in Loadout screen and other UI contexts (community fix from Piogre)\n[*]Fixed team color of attachments and Übersaw vial in inventory inspect and backpack icons (community fix from Piogre)\n[*]Fixed Lollichop being invisible to players not using Pyrovision (community fix from Piogre)\n[*]Fixed Half-Zatoichi being invisible when held by disguised Spy (community fix from Piogre)\n[*]Fixed Demoman using the wrong animations for the Half-Zatoichi in the Loadout screen and other UI contexts (community fix from Piogre)\n[*]Fixed some original Festivize weapons not displaying properly when inspecting them (community fix from Piogre)\n[*]Fixed Beach Ball temporarily going invisible when shot at (community fix from Joey)\n[*]Fixed some projectiles not pushing the Beach Ball when colliding with it\n[*]Updated Beach Ball collision to be an actual sphere\n[*]Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)\n[*]Updated backpack image for the Stahlhelm\n[*]Updated the Frantic Spooker, Frightened Poltergeist, and Energetic Haunter Unusual effects to fix a parenting issue\n[*]Updated equip_region for Archimedes, Mecha-Medes, Archimedes the Undying, and Santarchimedes (community fix from DiskIntegrity)\n[*]Updated/Added some tournament medals\n[*]Updated some default settings[list]\n[*]Raised default FOV from 75 to 90\n[*]Enabled hit and kill sound effects\n[*]Enabled the bell when Sniper's charge reaches full\n[*]Default Medi Gun to toggle instead of hold down[/list]\n[*]Updated cp_gravelpit_snowy[list]\n[*]Restructured events\n[*]Removed unnecessary files[/list]\n[/list]",
+        "feedlabel": "Community Announcements",
+        "date": 1796772970,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 440,
+        "tags": [
+          "patchnotes"
+        ]
+      },
+      {
+        "gid": "1851729137108409",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1851729137108409",
+        "is_external_url": true,
+        "author": "",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<br>\n<b>Happy Smissmas 2026!</b>\n<ul>\n<li>All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries.\n<li>Featuring 5 new community maps: Permafrost, Sawtooth, Outpost, Fjord, and Snowbank\n<li>Added the Winter 2026 Cosmetic Case<ul>\n<li>Contains 23 new community-contributed items\n<li>The Festivizer can be found as a bonus drop when opening the case</ul>\n<li>Added 3 new community-contributed taunts to the Mann Co. Store<ul>\n<li>Taunt: No Sweat!\n<li>Taunt: Tex Support\n<li>Taunt: Get Well Soon</ul>\n<li>Added 16 new community-created Unusual effects<ul>\n<li>7 new effects for Unusual hats\n<li>9 new effects for Unusual taunts</ul>\n<li>Added lots of weapons to the list that can be Festivized (community-created changes!)\n<li>All cosmetic and taunt cases will grant Smissmas 2026 Unusual effects instead of their normal Unusual effects during the event. This does not include crates.\n<li>Mann Co. Store winter sale!\n<li>Smissmas runs through January 7th, 2027\n</ul>\n<b>General</b>\n<ul>\n<li>Security and stability improvements\n<li>Added Festivizer Support for weapons that change their models (community fix from Piogre)\n<li>Added support to \"Inspect Item\" from Backpack for Sappers, Construction PDA, Disguise (community fix from Piogre)\n<li>Fixed missing BLU skin for the Bird's Eye Viewer\n<li>Fixed client crash related to the Scout's Grand Slam taunt attack (community fix from fooberticus)\n<li>Fixed Exorcism not working properly for the Stickybomb launcher and Ullapool Caber's explosion kills (community fix from FrozenDragon)\n<li>Fixed jiggle bone inconsistency for the Florida LAN 2014 medals (community fix from Chickenman)\n<li>Fixed missing smoke effect for The Bolted Bombardier, The Scoper's Smoke, The Horned Honcho, and Minnesota Slick items (community fix from Chickenman)\n<li>Fixed inconsistent VMT parameters for The Finder's Fee and The Holiday Headcase (community fix from DiskIntegrity)\n<li>Fixed inconsistent VMT parameters for BLU team zombie Demoman (community fix from Chickenman)\n<li>Fixed The Holiday Punch's VMTs lacking support for crit & minicrit glows (community fix from Whurrhurr)\n<li>Fixed the Voodoo-Cursed Spy Soul eyes not glowing when the player is Übercharged\n<li>Fixed Strangle Wrangler not tracking Dominations\n<li>Fixed the \"Health\" material proxy not working on cosmetics\n<li>Fixed Festivizer not attaching to jigglebones correctly in Loadout screen and other UI contexts (community fix from Piogre)\n<li>Fixed team color of attachments and Übersaw vial in inventory inspect and backpack icons (community fix from Piogre)\n<li>Fixed Lollichop being invisible to players not using Pyrovision (community fix from Piogre)\n<li>Fixed Half-Zatoichi being invisible when held by disguised Spy (community fix from Piogre)\n<li>Fixed Demoman using the wrong animations for the Half-Zatoichi in the Loadout screen and other UI contexts (community fix from Piogre)\n<li>Fixed some original Festivize weapons not displaying properly when inspecting them (community fix from Piogre)\n<li>Fixed Beach Ball temporarily going invisible when shot at (community fix from Joey)\n<li>Fixed some projectiles not pushing the Beach Ball when colliding with it\n<li>Updated Beach Ball collision to be an actual sphere\n<li>Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)\n<li>Updated backpack image for the Stahlhelm\n<li>Updated the Frantic Spooker, Frightened Poltergeist, and Energetic Haunter Unusual effects to fix a parenting issue\n<li>Updated equip_region for Archimedes, Mecha-Medes, Archimedes the Undying, and Santarchimedes (community fix from DiskIntegrity)\n<li>Updated/Added some tournament medals\n<li>Updated some default settings<ul>\n<li>Raised default FOV from 75 to 90\n<li>Enabled hit and kill sound effects\n<li>Enabled the bell when Sniper's charge reaches full\n<li>Default Medi Gun to toggle instead of hold down</ul>\n<li>Updated cp_gravelpit_snowy<ul>\n<li>Restructured events\n<li>Removed unnecessary files</ul>\n</ul>",
+        "feedlabel": "TF2 Blog",
+        "date": 1796772900,
+        "feedname": "tf2_blog",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1851095567593208",
+        "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851095567593208",
+        "is_external_url": true,
+        "author": "Lincoln Carpenter",
+        "contents": "<img src=\"https://cdn.mos.cms.futurecdn.net/aKsinAhHaPAXyLZ3PqPb6o-1920-80.jpg\"/><br><br>\n                This week, Bungie is releasing Marathon's <a href=\"https://www.pcgamer.com/games/fps/bungie-drops-gameplay-trailer-for-marathons-co-op-pve-roguelite-mode-and-swanky-new-social-space/\" target=\"_blank\">massive Symbiosis update</a> as an attempt to reorient its extraction shooter's trajectory with PvE and team deathmatch offerings. That substantial revision is emblematic of the greater course correction ongoing at the studio as it works to climb back from its nadir of studio mismanagement, repeated layoff waves, and the all-in gamble on Marathon's extraction-centric future...\n                <a href=\"https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/?utm_source=steam&utm_medium=referral\" target=\"_blank\">Read more.</a>",
+        "feedlabel": "PC Gamer",
+        "date": 1796768370,
+        "feedname": "PC Gamer",
+        "feed_type": 0,
+        "appid": 1085660
+      },
+      {
         "gid": "1851095567592272",
         "title": "Playoffs at the PGL Singapore Major",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592272",
@@ -190,77 +274,6 @@
         ]
       },
       {
-        "gid": "1850460852983749",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852983749",
-        "is_external_url": true,
-        "author": "erics",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n[list]\n[*]Fixed clients not respawning when killed\n[/list]\n",
-        "feedlabel": "Community Announcements",
-        "date": 1795661845,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 440,
-        "tags": [
-          "patchnotes"
-        ]
-      },
-      {
-        "gid": "1850460852983751",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://store.steampowered.com/news/295560/",
-        "is_external_url": false,
-        "author": "Valve",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed clients not respawning when killed<br></ul>",
-        "feedlabel": "Product Update",
-        "date": 1795661820,
-        "feedname": "steam_updates",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
-        "gid": "1850460852983763",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1850460852983763",
-        "is_external_url": true,
-        "author": "",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>Fixed clients not respawning when killed\n</ul>",
-        "feedlabel": "TF2 Blog",
-        "date": 1795661820,
-        "feedname": "tf2_blog",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
-        "gid": "1850460852983577",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852983577",
-        "is_external_url": true,
-        "author": "erics",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n[list]\n[*]For mod developers: Updated Rubikon\n[/list]",
-        "feedlabel": "Community Announcements",
-        "date": 1795658318,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 440,
-        "tags": [
-          "patchnotes"
-        ]
-      },
-      {
-        "gid": "1850460852983579",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://store.steampowered.com/news/295555/",
-        "is_external_url": false,
-        "author": "Valve",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>For mod developers: Updated Rubikon<br></ul>",
-        "feedlabel": "Product Update",
-        "date": 1795655340,
-        "feedname": "steam_updates",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
         "gid": "1850460852979142",
         "title": "7.42a Gameplay Patch",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852979142",
@@ -413,24 +426,6 @@
         "date": 1793289632,
         "feedname": "steam_community_announcements",
         "feed_type": 1,
-        "appid": 1085660,
-        "tags": [
-          "mod_reviewed",
-          "ModAct_1827889981_1793290783_0",
-          "mod_require_rereview"
-        ]
-      },
-      {
-        "gid": "1846651706692498",
-        "title": "Bungie раскроет планы по возвращению контента в Destiny 2 на следующей неделе",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1846651706692498",
-        "is_external_url": true,
-        "author": "",
-        "contents": "<img src=\"https://i.playground.ru/e/v42PU3_had4FyXKZ_PXTEA.jpeg\"/>\n              <br />\n                                                                                <p>Bungie продолжает работать над возвращением контента, удалённого из Destiny 2 за прошедшие годы. Ранее компания заявила, что «не собирается останавливаться» и намерена сохранить наследие франшизы, начав с восстановления всего, что было убрано из игры.</p>                                                                                  <p>Как сообщает TheGamePost, Джош Дин ответил игрокам в X, отметив, что команда «планирует выпустить обновление» о процессе разблокировки контента на следующей неделе. В предыдущем посте он признал, что у сообщества могут возникнуть вопросы о разблокировке, потенциальных будущих обновлениях Destiny 2 и о том, что ждёт франшизу в целом.</p>                                                        <p>По словам Дина, процесс будет «очень продуманным», а о первом этапе расскажут ближе к концу октября. Он также уточнил, что предстоящее обновление не будет традиционной дорожной картой — вместо этого информацию представят в виде «индикатора прогресса». Цель — приблизить сообщество к этапам разработки, чётко обозначить возникающие проблемы и предоставить игрокам наглядные доказательства проделанной работы.</p>                                                        <p>Точную дату публикации сообщения Джош Дин не назвал.</p>",
-        "feedlabel": "PlayGround.ru - официальная группа",
-        "date": 1792438911,
-        "feedname": "PlayGround.ru - официальная группа",
-        "feed_type": 0,
         "appid": 1085660
       }
     ]
