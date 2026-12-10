@@ -2,6 +2,74 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1851729137112196",
+        "title": "Valve добавила в Dota 2 нового героя Bex & Bogg - дуэт ведьмы и пожирателя миров",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137112196",
+        "is_external_url": true,
+        "author": "",
+        "contents": "<img src=\"https://i.playground.ru/e/VPER7qZAdtpef6JaCazyVQ.jpeg\"/>\n              <br />\n                                                                                <p>В Dota 2 появился новый герой Bex & Bogg. Анонс опубликован на официальном сайте игры. По лору, Бекс — младшая ведьма второго ранга, которой все запрещали призывать Богг-Шуггота, пожирателя миров. Тот казался очень вежливым, когда нашёптывал ей о призыве. В итоге выяснилось, что Бекс была права: Богг-Шуггот хотел поглотить лишь её дружбу.</p>                                                        <p>На поле боя Бекс и Богг действуют как лучшие друзья: создают вселенские ужасы, сводят врагов с ума и объединяются в шар, пожирающий всё на пути. С призывом Богг-Шуггота раскрылась и истинная сущность Кольяччи, Короля кукол. Его настоящий облик можно увидеть на новых уровнях сложности «Арлекин» и «Король кукол» в режиме «Балаган безумия». Для самых стойких доступна сложность «Безумие», где Кольяччи становится сильнее бесконечно.</p>                                                        <p>Новый герой присоединится к труппе персонажей, которые будут следить за рассудком игроков в бесконечных сражениях и стремлении к новым достижениям.</p>",
+        "feedlabel": "PlayGround.ru - официальная группа",
+        "date": 1796856041,
+        "feedname": "PlayGround.ru - официальная группа",
+        "feed_type": 0,
+        "appid": 570
+      },
+      {
+        "gid": "1851729137112123",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112123",
+        "is_external_url": true,
+        "author": "EricS",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n[list]\n[*] Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre)\n[*] Fixed not being able to throw a Festivized Flying Guillotine\n[*] Fixed missing Pyro sounds for Taunt: No Sweat!\n[*] Fixed sound timing issue for Heavy's Taunt: No Sweat!\n[*] Updated the Knight's Oath to fix clipping problems\n[*] Updated the Permafrost Parka to fix clipping problems\n[/list]\n",
+        "feedlabel": "Community Announcements",
+        "date": 1796854708,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 440,
+        "tags": [
+          "patchnotes"
+        ]
+      },
+      {
+        "gid": "1851729137112122",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://store.steampowered.com/news/298269/",
+        "is_external_url": false,
+        "author": "Valve",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre)<br><li>Fixed not being able to throw a Festivized Flying Guillotine<br><li>Fixed missing Pyro sounds for Taunt: No Sweat!<br><li>Fixed sound timing issue for Heavy's Taunt: No Sweat!<br><li>Updated the Knight's Oath to fix clipping problems<br><li>Updated the Permafrost Parka to fix clipping problems<br></ul>",
+        "feedlabel": "Product Update",
+        "date": 1796854620,
+        "feedname": "steam_updates",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1851729137112124",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1851729137112124",
+        "is_external_url": true,
+        "author": "",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre)\n<li>Fixed not being able to throw a Festivized Flying Guillotine\n<li>Fixed missing Pyro sounds for Taunt: No Sweat!\n<li>Fixed sound timing issue for Heavy's Taunt: No Sweat!\n<li>Updated the Knight's Oath to fix clipping problems\n<li>Updated the Permafrost Parka to fix clipping problems\n</ul>",
+        "feedlabel": "TF2 Blog",
+        "date": 1796854620,
+        "feedname": "tf2_blog",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1851729137112094",
+        "title": "NEW HERO: BEX & BOGG",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112094",
+        "is_external_url": true,
+        "author": "krAnk0r",
+        "contents": "[url=https://www.dota2.com/bex][img]{STEAM_CLAN_LOC_IMAGE}/3703047/ab0dd63358e892d3d412a0f9864ad8ce5fb7276b.png[/img][/url]\nHer whole life, everyone's told Bex (junior witch second class) not to summon Bogg Shuggoth (the World Devourer) into our world, even though he always seemed really nice when he whispered to her in the dark to summon him into our world. Well, it turns out Bex was right and everyone else was wrong. All Bogg Shuggoth wanted to devour was her friendship.\n\nIntroducing [url=https://www.dota2.com/bex]BEX & BOGG[/url], Dota's newest combined hero of two inseparable best friends — especially on the battlefield, where they enjoy typical best friend stuff like summoning unspeakable cosmic horrors, driving their enemies murderously insane, and merging into a rolling ball of horror devouring everything in its path.\n\nWith Bogg's summoning complete, the Puppet King Cogliacci's true form is also revealed. He waits for you in the new [b]Harlequin[/b] and [b]Puppet King[/b] difficulty modes available now in the Midway of Madness. If those prove too easy, you can also unlock [b]Insanity[/b] mode, where the difficulty of each run rises every time you defeat Cogliacci. That's right. He'll just keep getting stronger and stronger, forever. You'd have to be mad to even try. Which means we've also added Bex & Bogg and a fresh troupe of heroes to call to the stage (along with a batch of new achievements) to help keep your grip on sanity as you battle endlessly trying to find its limits.",
+        "feedlabel": "Community Announcements",
+        "date": 1796854132,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 570
+      },
+      {
         "gid": "1851729137109291",
         "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/30~12/6)",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109291",
@@ -53,48 +121,6 @@
         "feedlabel": "Product Update",
         "date": 1796776440,
         "feedname": "steam_updates",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
-        "gid": "1851729137108509",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1851729137108509",
-        "is_external_url": true,
-        "author": "",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>Security fixes for Mann vs. Machine\n</ul>",
-        "feedlabel": "TF2 Blog",
-        "date": 1796776440,
-        "feedname": "tf2_blog",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
-        "gid": "1851729137108401",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137108401",
-        "is_external_url": true,
-        "author": "EricS",
-        "contents": "[img]{STEAM_CLAN_LOC_IMAGE}/554111/4847ca157ba3cb0333d18321d9ae3a2b0b51b6e5.png[/img]\n\nAn update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n\n[b]Happy Smissmas 2026![/b]\n[list]\n[*]All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries.\n[*]Featuring 5 new community maps: Permafrost, Sawtooth, Outpost, Fjord, and Snowbank\n[*]Added the Winter 2026 Cosmetic Case[list]\n[*]Contains 23 new community-contributed items\n[*]The Festivizer can be found as a bonus drop when opening the case[/list]\n[*]Added 3 new community-contributed taunts to the Mann Co. Store[list]\n[*]Taunt: No Sweat!\n[*]Taunt: Tex Support\n[*]Taunt: Get Well Soon[/list]\n[*]Added 16 new community-created Unusual effects[list]\n[*]7 new effects for Unusual hats\n[*]9 new effects for Unusual taunts[/list]\n[*]Added lots of weapons to the list that can be Festivized (community-created changes!)\n[*]All cosmetic and taunt cases will grant Smissmas 2026 Unusual effects instead of their normal Unusual effects during the event. This does not include crates.\n[*]Mann Co. Store winter sale!\n[*]Smissmas runs through January 7th, 2027\n[/list]\n[b]General[/b]\n[list]\n[*]Security and stability improvements\n[*]Added Festivizer Support for weapons that change their models (community fix from Piogre)\n[*]Added support to \"Inspect Item\" from Backpack for Sappers, Construction PDA, Disguise (community fix from Piogre)\n[*]Fixed missing BLU skin for the Bird's Eye Viewer\n[*]Fixed client crash related to the Scout's Grand Slam taunt attack (community fix from fooberticus)\n[*]Fixed Exorcism not working properly for the Stickybomb launcher and Ullapool Caber's explosion kills (community fix from FrozenDragon)\n[*]Fixed jiggle bone inconsistency for the Florida LAN 2014 medals (community fix from Chickenman)\n[*]Fixed missing smoke effect for The Bolted Bombardier, The Scoper's Smoke, The Horned Honcho, and Minnesota Slick items (community fix from Chickenman)\n[*]Fixed inconsistent VMT parameters for The Finder's Fee and The Holiday Headcase (community fix from DiskIntegrity)\n[*]Fixed inconsistent VMT parameters for BLU team zombie Demoman (community fix from Chickenman)\n[*]Fixed The Holiday Punch's VMTs lacking support for crit & minicrit glows (community fix from Whurrhurr)\n[*]Fixed the Voodoo-Cursed Spy Soul eyes not glowing when the player is Übercharged\n[*]Fixed Strangle Wrangler not tracking Dominations\n[*]Fixed the \"Health\" material proxy not working on cosmetics\n[*]Fixed Festivizer not attaching to jigglebones correctly in Loadout screen and other UI contexts (community fix from Piogre)\n[*]Fixed team color of attachments and Übersaw vial in inventory inspect and backpack icons (community fix from Piogre)\n[*]Fixed Lollichop being invisible to players not using Pyrovision (community fix from Piogre)\n[*]Fixed Half-Zatoichi being invisible when held by disguised Spy (community fix from Piogre)\n[*]Fixed Demoman using the wrong animations for the Half-Zatoichi in the Loadout screen and other UI contexts (community fix from Piogre)\n[*]Fixed some original Festivize weapons not displaying properly when inspecting them (community fix from Piogre)\n[*]Fixed Beach Ball temporarily going invisible when shot at (community fix from Joey)\n[*]Fixed some projectiles not pushing the Beach Ball when colliding with it\n[*]Updated Beach Ball collision to be an actual sphere\n[*]Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)\n[*]Updated backpack image for the Stahlhelm\n[*]Updated the Frantic Spooker, Frightened Poltergeist, and Energetic Haunter Unusual effects to fix a parenting issue\n[*]Updated equip_region for Archimedes, Mecha-Medes, Archimedes the Undying, and Santarchimedes (community fix from DiskIntegrity)\n[*]Updated/Added some tournament medals\n[*]Updated some default settings[list]\n[*]Raised default FOV from 75 to 90\n[*]Enabled hit and kill sound effects\n[*]Enabled the bell when Sniper's charge reaches full\n[*]Default Medi Gun to toggle instead of hold down[/list]\n[*]Updated cp_gravelpit_snowy[list]\n[*]Restructured events\n[*]Removed unnecessary files[/list]\n[/list]",
-        "feedlabel": "Community Announcements",
-        "date": 1796772970,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 440,
-        "tags": [
-          "patchnotes"
-        ]
-      },
-      {
-        "gid": "1851729137108409",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1851729137108409",
-        "is_external_url": true,
-        "author": "",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<br>\n<b>Happy Smissmas 2026!</b>\n<ul>\n<li>All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries.\n<li>Featuring 5 new community maps: Permafrost, Sawtooth, Outpost, Fjord, and Snowbank\n<li>Added the Winter 2026 Cosmetic Case<ul>\n<li>Contains 23 new community-contributed items\n<li>The Festivizer can be found as a bonus drop when opening the case</ul>\n<li>Added 3 new community-contributed taunts to the Mann Co. Store<ul>\n<li>Taunt: No Sweat!\n<li>Taunt: Tex Support\n<li>Taunt: Get Well Soon</ul>\n<li>Added 16 new community-created Unusual effects<ul>\n<li>7 new effects for Unusual hats\n<li>9 new effects for Unusual taunts</ul>\n<li>Added lots of weapons to the list that can be Festivized (community-created changes!)\n<li>All cosmetic and taunt cases will grant Smissmas 2026 Unusual effects instead of their normal Unusual effects during the event. This does not include crates.\n<li>Mann Co. Store winter sale!\n<li>Smissmas runs through January 7th, 2027\n</ul>\n<b>General</b>\n<ul>\n<li>Security and stability improvements\n<li>Added Festivizer Support for weapons that change their models (community fix from Piogre)\n<li>Added support to \"Inspect Item\" from Backpack for Sappers, Construction PDA, Disguise (community fix from Piogre)\n<li>Fixed missing BLU skin for the Bird's Eye Viewer\n<li>Fixed client crash related to the Scout's Grand Slam taunt attack (community fix from fooberticus)\n<li>Fixed Exorcism not working properly for the Stickybomb launcher and Ullapool Caber's explosion kills (community fix from FrozenDragon)\n<li>Fixed jiggle bone inconsistency for the Florida LAN 2014 medals (community fix from Chickenman)\n<li>Fixed missing smoke effect for The Bolted Bombardier, The Scoper's Smoke, The Horned Honcho, and Minnesota Slick items (community fix from Chickenman)\n<li>Fixed inconsistent VMT parameters for The Finder's Fee and The Holiday Headcase (community fix from DiskIntegrity)\n<li>Fixed inconsistent VMT parameters for BLU team zombie Demoman (community fix from Chickenman)\n<li>Fixed The Holiday Punch's VMTs lacking support for crit & minicrit glows (community fix from Whurrhurr)\n<li>Fixed the Voodoo-Cursed Spy Soul eyes not glowing when the player is Übercharged\n<li>Fixed Strangle Wrangler not tracking Dominations\n<li>Fixed the \"Health\" material proxy not working on cosmetics\n<li>Fixed Festivizer not attaching to jigglebones correctly in Loadout screen and other UI contexts (community fix from Piogre)\n<li>Fixed team color of attachments and Übersaw vial in inventory inspect and backpack icons (community fix from Piogre)\n<li>Fixed Lollichop being invisible to players not using Pyrovision (community fix from Piogre)\n<li>Fixed Half-Zatoichi being invisible when held by disguised Spy (community fix from Piogre)\n<li>Fixed Demoman using the wrong animations for the Half-Zatoichi in the Loadout screen and other UI contexts (community fix from Piogre)\n<li>Fixed some original Festivize weapons not displaying properly when inspecting them (community fix from Piogre)\n<li>Fixed Beach Ball temporarily going invisible when shot at (community fix from Joey)\n<li>Fixed some projectiles not pushing the Beach Ball when colliding with it\n<li>Updated Beach Ball collision to be an actual sphere\n<li>Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)\n<li>Updated backpack image for the Stahlhelm\n<li>Updated the Frantic Spooker, Frightened Poltergeist, and Energetic Haunter Unusual effects to fix a parenting issue\n<li>Updated equip_region for Archimedes, Mecha-Medes, Archimedes the Undying, and Santarchimedes (community fix from DiskIntegrity)\n<li>Updated/Added some tournament medals\n<li>Updated some default settings<ul>\n<li>Raised default FOV from 75 to 90\n<li>Enabled hit and kill sound effects\n<li>Enabled the bell when Sniper's charge reaches full\n<li>Default Medi Gun to toggle instead of hold down</ul>\n<li>Updated cp_gravelpit_snowy<ul>\n<li>Restructured events\n<li>Removed unnecessary files</ul>\n</ul>",
-        "feedlabel": "TF2 Blog",
-        "date": 1796772900,
-        "feedname": "tf2_blog",
         "feed_type": 0,
         "appid": 440
       },
@@ -287,25 +313,6 @@
         ]
       },
       {
-        "gid": "1850460852979142",
-        "title": "7.42a Gameplay Patch",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852979142",
-        "is_external_url": true,
-        "author": "flynnch",
-        "contents": "Patch 7.42a is out now and you can check out the patch notes [url=\"https://www.dota2.com/patches/7.42a\"]here[/url].\n\nIn addition, we've recently addressed the following issues:\n[list][*] Fixed a server crash related to the Tormentor dying\n[*] Fixed a crash that sometimes occurred when building Ristul's Devotion\n[*] Fixed a server crash that could happen when Kez's Grappling Claw is reflected\n[*] Fixed a crash related to Techies' Sticky Bomb\n\n[*] Fixed pseudo-queued orders not getting the correct priority (e.g. Naga Siren's Mirror Image interrupting Power Treads toggling)\n[*] Fixed some subtle \"stop\" command behavior\n[*] Fixed a bug with turning to face a point to cast\n[*] Fixed lane creeps giving up on their path on the last segment before reaching their goal\n[*] Fixed cast attacks using the base attack range instead of the ability's cast range\n[*] Fixed sleeping neutral camps looking for and camps remembering previous targets\n[*] Fixed neutral camp behavior when attacked by invisible attackers\n\n[*] Fixed health restoration from neutral creeps not counting toward healing contribution tracking\n[*] Fixed custom terrain tree models not being usable with Nature's Prophet's Nature's Call\n[*] Fixed areas around the medium camps outside the Safelane Tier 1 towers being unintentionally pathable\n[*] Fixed a random arch appearing in the Dire stream on the Immortal Gardens terrain\n[*] Fixed a misaligned tile on the Autumn terrain\n[*] Fixed a visual gap in the map near the Dire fountain\n\n[*] Fixed Mindbreaker not working on hero clones\n[*] Fixed Mindbreaker duration not being properly modified by Item Potency\n[*] Fixed Raindrop shield particle not scaling with hero size\n[*] Fixed Silver Edge duration not being properly modified by Item Potency\n[*] Fixed Starforge's meteor burn using the Meteor Hammer burn particle\n\n[*] Fixed Beastmaster's Thunderhide not dying when the Summon Thunderhide ability is lost (Rubick's Spell Steal or Morphling's Replicate)\n[*] Fixed Brewmaster's Aghanim's Scepter Brewed Up not working correctly\n[*] Fixed Chaos Knight's Armageddon charge hitting while Chaos Knight is stunned, hexed, feared or hidden\n[*] Fixed Chen's Zealot not dying when the Zealot ability is lost (Rubick's Spell Steal or Morphling's Replicate)\n[*] Fixed Chen's Innate not working on units he summoned\n[*] Fixed Enchantress's Impetus spear visually going through the ground\n[*] Fixed Juggernaut having 175% Item Potency while spinning with Aghanim's Scepter instead of 75%\n[*] Fixed Largo's Encore increasing the cooldown of Caduceus' Empower Spell\n[*] Fixed Lycan's Wolf Bite permanently setting the target's max attack range to 150\n[*] Fixed Luna's Moon Glaive bounces triggering Snakebite\n[*] Fixed Meepo held by Divided We Stand being targetable and selectable\n[*] Fixed Meepo's innate not working\n[*] Fixed Morphling illusions being small if created after using Aghanim's Scepter\n[*] Fixed Morphling's Aghanim's Scepter secondary debuffs lasting longer than intended\n[*] Fixed Morphling's Aghanim's Scepter ending too early when all Shadow Shaman Shackles were cast on one target\n[*] Fixed Morphling's Aghanim's Scepter not working with Snowball, Death Seeker, Boomerang, Companion Run and Spirit Walk\n[*] Fixed Morphling's Aghanim's Scepter illusions being able to multicast\n[*] Fixed Morphling's Aghanim's Scepter vector-targeted abilities not behaving correctly\n[*] Fixed Morphling's Aghanim's Scepter incorrectly echoing Phantom Strike and Gush\n[*] Fixed removing Aghanim's Scepter from Morphling while replicated Gush projectiles are flying, leaving a permanent projectile on the map\n[*] Fixed Morphling's Aghanim's Scepter's interaction with abilities with optional unit-targetting (Breathe Fire, Dual Breath, Earth Spike, etc.) that created echoes, but did not cast anything\n[*] Fixed Rubick's Spell Steal interaction with Ahead, Armageddon and Phantasm\n[*] Fixed a stolen Disruptor Kinetic Fence not behaving properly\n[*] Fixed Sniper being unable to proc Headshot when he had multiple projectiles in flight\n[*] Fixed Tinker's turret missile explosion particle not being overridable by cosmetics\n[*] Fixed Venomancer's Noxious Plague not spreading if the target died from the first tick of damage\n[/list]",
-        "feedlabel": "Community Announcements",
-        "date": 1795563544,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 570,
-        "tags": [
-          "patchnotes",
-          "mod_reviewed",
-          "ModAct_1890460210_1795564640_0",
-          "mod_require_rereview"
-        ]
-      },
-      {
         "gid": "1849827110444052",
         "title": "Counter-Strike 2 Update",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052",
@@ -320,19 +327,6 @@
         "tags": [
           "patchnotes"
         ]
-      },
-      {
-        "gid": "1849827110439479",
-        "title": "New Dota 2 patch tries to help games end faster, adds an item that summons super creeps in every lane at once",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1849827110439479",
-        "is_external_url": true,
-        "author": "Justin Wagner",
-        "contents": "<img src=\"https://cdn.mos.cms.futurecdn.net/rPdj5KUrcUw2ZvWuDYHyZP-1920-80.png\"/><br><br>\n                The longest game of Dota I've played was comfortably past the 70-minute mark. Matches that gloriously long-winded can be fun in small doses, but they can also be exhausting and infuriating—this is Dota we're talking about, after all. The latest patch to rearrange the venerable MOBA, 7.42, is <a href=\"https://www.dota2.com/patches/7.42\" target=\"_blank\">finally here</a>, and it's got tons of changes that might just prevent your games from going feature length...\n                <a href=\"https://www.pcgamer.com/games/moba/new-dota-2-patch-tries-to-help-games-end-faster-adds-an-item-that-summons-super-creeps-in-every-lane-at-once/?utm_source=steam&utm_medium=referral\" target=\"_blank\">Read more.</a>",
-        "feedlabel": "PC Gamer",
-        "date": 1795378153,
-        "feedname": "PC Gamer",
-        "feed_type": 0,
-        "appid": 570
       },
       {
         "gid": "1849827110426557",
