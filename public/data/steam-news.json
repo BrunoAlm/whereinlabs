@@ -2,6 +2,48 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1851729137116521",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116521",
+        "is_external_url": true,
+        "author": "erics",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n[list]\n[*]Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics\n[*]Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other areas (community fix from Piogre)\n[*]Updated the Patriots Legacy[list]\n[*]Adjusted phong setting\n[*]Updated backpack icon[/list]\n[*]Updated the Bomber Commander[list]\n[*]Fixed issues with textues\n[*]Upated rigging and LODs\n[*]Updated backpack icon[/list]\n[*]Updated pd_nutcracker[list]\n[*]Nutcracker's Voicelines start a few seconds later to avoid getting cut off by the announcer\n[*]Fixed an area portal window fading out at a short distance to stop players hiding behind it\n[*]Improved clipping[/list]\n[*]Updated pl_permafrost[list]\n[*]Fixed an exploit allowing Engineers to build out of bounds near Point B and in a few other spots\n[*]Increased fade distances on several tree and payload track models to prevent them from disappearing prematurely\n[*]Balanced respawn wave times for both teams\n[*]Added a missing func_respawnroomvisualizer to BLU's second spawn\n[*]Adjusted sunlight and ambient shadow lighting to reduce the yellow tint\n[*]Removed unnecessary cover on the stairs inside the small wooden building near Point B\n[*]Minor lighting adjustments in several areas[/list]\n[*]Updated pl_sawtooth[list]\n[*]Fixed tree models using an outdated version\n[*]Fixed a spot the cart could get players stuck in around the D underground area\n[*]Fixed a spot in BLU's last spawn where players could build\n[*]Added door that unlocks after C capture, that prevents RED Snipers from standing in the dumping shack\n[*]3d skybox improvements\n[*]Clipping, detailing and level geometry improvements[/list]\n[*]Updated koth_fjord[list]\n[*]Engineers can no longer build inside the spawn\n[*]Adjusted respawn waves\n[*]Blocked certain sightlines\n[*]Minor visual changes[/list]\n[/list]\n",
+        "feedlabel": "Community Announcements",
+        "date": 1796943024,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 440,
+        "tags": [
+          "patchnotes"
+        ]
+      },
+      {
+        "gid": "1851729137116522",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://store.steampowered.com/news/298588/",
+        "is_external_url": false,
+        "author": "Valve",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics<br><li>Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other areas (community fix from Piogre)<br><li>Updated the Patriots Legacy<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Adjusted phong setting<br><li>Updated backpack icon</ul><li>Updated the Bomber Commander<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed issues with textues<br><li>Upated rigging and LODs<br><li>Updated backpack icon</ul><li>Updated pd_nutcracker<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Nutcracker's Voicelines start a few seconds later to avoid getting cut off by the announcer<br><li>Fixed an area portal window fading out at a short distance to stop players hiding behind it<br><li>Improved clipping</ul><li>Updated pl_permafrost<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed an exploit allowing Engineers to build out of bounds near Point B and in a few other spots<br><li>Increased fade distances on several tree and payload track models to prevent them from disappearing prematurely<br><li>Balanced respawn wave times for both teams<br><li>Added a missing func_respawnroomvisualizer to BLU's second spawn<br><li>Adjusted sunlight and ambient shadow lighting to reduce the yellow tint<br><li>Removed unnecessary cover on the stairs inside the small wooden building near Point B<br><li>Minor lighting adjustments in several areas</ul><li>Updated pl_sawtooth<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed tree models using an outdated version<br><li>Fixed a spot the cart could get players stuck in around the D underground area<br><li>Fixed a spot in BLU's last spawn where players could build<br><li>Added door that unlocks after C capture, that prevents RED Snipers from standing in the dumping shack<br><li>3d skybox improvements<br><li>Clipping, detailing and level geometry improvements</ul><li>Updated koth_fjord<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Engineers can no longer build inside the spawn<br><li>Adjusted respawn waves<br><li>Blocked certain sightlines<br><li>Minor visual changes</ul></ul>",
+        "feedlabel": "Product Update",
+        "date": 1796942940,
+        "feedname": "steam_updates",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1851729137116525",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1851729137116525",
+        "is_external_url": true,
+        "author": "",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics\n<li>Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other areas (community fix from Piogre)\n<li>Updated the Patriots Legacy<ul>\n<li>Adjusted phong setting\n<li>Updated backpack icon</ul>\n<li>Updated the Bomber Commander<ul>\n<li>Fixed issues with textues\n<li>Upated rigging and LODs\n<li>Updated backpack icon</ul>\n<li>Updated pd_nutcracker<ul>\n<li>Nutcracker's Voicelines start a few seconds later to avoid getting cut off by the announcer\n<li>Fixed an area portal window fading out at a short distance to stop players hiding behind it\n<li>Improved clipping</ul>\n<li>Updated pl_permafrost<ul>\n<li>Fixed an exploit allowing Engineers to build out of bounds near Point B and in a few other spots\n<li>Increased fade distances on several tree and payload track models to prevent them from disappearing prematurely\n<li>Balanced respawn wave times for both teams\n<li>Added a missing func_respawnroomvisualizer to BLU's second spawn\n<li>Adjusted sunlight and ambient shadow lighting to reduce the yellow tint\n<li>Removed unnecessary cover on the stairs inside the small wooden building near Point B\n<li>Minor lighting adjustments in several areas</ul>\n<li>Updated pl_sawtooth<ul>\n<li>Fixed tree models using an outdated version\n<li>Fixed a spot the cart could get players stuck in around the D underground area\n<li>Fixed a spot in BLU's last spawn where players could build\n<li>Added door that unlocks after C capture, that prevents RED Snipers from standing in the dumping shack\n<li>3d skybox improvements\n<li>Clipping, detailing and level geometry improvements</ul>\n<li>Updated koth_fjord<ul>\n<li>Engineers can no longer build inside the spawn\n<li>Adjusted respawn waves\n<li>Blocked certain sightlines\n<li>Minor visual changes</ul>\n</ul>",
+        "feedlabel": "TF2 Blog",
+        "date": 1796942940,
+        "feedname": "tf2_blog",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
         "gid": "1851729137112196",
         "title": "Valve добавила в Dota 2 нового героя Bex & Bogg - дуэт ведьмы и пожирателя миров",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137112196",
@@ -44,19 +86,6 @@
         "appid": 440
       },
       {
-        "gid": "1851729137112124",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1851729137112124",
-        "is_external_url": true,
-        "author": "",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre)\n<li>Fixed not being able to throw a Festivized Flying Guillotine\n<li>Fixed missing Pyro sounds for Taunt: No Sweat!\n<li>Fixed sound timing issue for Heavy's Taunt: No Sweat!\n<li>Updated the Knight's Oath to fix clipping problems\n<li>Updated the Permafrost Parka to fix clipping problems\n</ul>",
-        "feedlabel": "TF2 Blog",
-        "date": 1796854620,
-        "feedname": "tf2_blog",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
         "gid": "1851729137112094",
         "title": "NEW HERO: BEX & BOGG",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112094",
@@ -94,35 +123,6 @@
         "feedname": "Gamemag.ru",
         "feed_type": 0,
         "appid": 1085660
-      },
-      {
-        "gid": "1851729137108504",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137108504",
-        "is_external_url": true,
-        "author": "erics",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n[list]\n[*]Security fixes for Mann vs. Machine\n[/list]\n",
-        "feedlabel": "Community Announcements",
-        "date": 1796776477,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 440,
-        "tags": [
-          "patchnotes"
-        ]
-      },
-      {
-        "gid": "1851729137108506",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://store.steampowered.com/news/298076/",
-        "is_external_url": false,
-        "author": "Valve",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Security fixes for Mann vs. Machine<br></ul>",
-        "feedlabel": "Product Update",
-        "date": 1796776440,
-        "feedname": "steam_updates",
-        "feed_type": 0,
-        "appid": 440
       },
       {
         "gid": "1851095567593208",
