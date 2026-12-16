@@ -2,6 +2,61 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1852363463723369",
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/07~12/13)",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723369",
+        "is_external_url": true,
+        "author": "[****] UZI",
+        "contents": "[img]{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png[/img]\n\n[h2][url=https://pubg.com/news/11506]Read the full announcement here![/url][/h2]",
+        "feedlabel": "Community Announcements",
+        "date": 1797404410,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 578080
+      },
+      {
+        "gid": "1852363463722683",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463722683",
+        "is_external_url": true,
+        "author": "erics",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n[list]\n[*]Security and stability improvements\n[*]Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)\n[*]Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)\n[*]Fixed itemtest freezing the game when adding a cosmetic\n[*]Fixed The Freedom Staff's eagle not glowing when crit-boosted (community fix from Chickenman)\n[*]Fixed missing material parameter for the Tiny Timber (community fix from Chickenman)\n[*]Fixed Disguise Kit / Engineer PDA menu closing when another player's PDA is removed (community fix from cappy)\n[*]Fixed inefficient lookup for item definitions by name (community fix from ficool2)\n[*]Fixed Permafrost, Sawtooth, Outpost, and Snowbank using the wrong images when voting between maps\n[*]Updated Ornamental Orb Unusual effect to fix snow particles on the floor showing up through players\n[*]Updated backpack icon for the Fancy Dress Uniform\n[*]Updated the Captain Kringle[list]\n[*]Fixed rigging issues\n[*]Fixed some clipping issues[/list]\n[*]Updated the Jolly Jacket[list]\n[*]Fixed clipping problems\n[*]Updated textures to fix blending issues\n[*]Updated backpack icon[/list]\n[*]Updated the Chimney Kickers[list]\n[*]Updated rigging to fix a problem with the Demoman\n[*]Updated textures to fix blending issues\n[*]Updated backpack icon[/list]\n[*]Updated cp_outpost[list]\n[*]Blocked a sightline around A\n[*]Adjusted routing around B\n[*]Fixed some stuck spots\n[*]Clipping and lighting improvements[/list]\n[*]Updated cp_metalworks[list]\n[*]Added an updated navmesh. Bots should path properly out of the updated forward spawn. \n[*]Fixed engineers being able to build in certain forward spawns\n[*]Turned the collision off on certain pipes in the garage connector between middle and second\n[*]Adjusted certain ramps to not have gaps or collision issues[/list]\n[*]Updated pl_redwood[list]\n[*]Fixed zipline sounds playing indefinitely in some cases\n[*]Fixed some unintended lines of sight\n[*]Visual fixes and adjustments[/list]\n[/list]\n",
+        "feedlabel": "Community Announcements",
+        "date": 1797385215,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 440,
+        "tags": [
+          "patchnotes"
+        ]
+      },
+      {
+        "gid": "1852363463722685",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://store.steampowered.com/news/299505/",
+        "is_external_url": false,
+        "author": "Valve",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Security and stability improvements<br><li>Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)<br><li>Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)<br><li>Fixed itemtest freezing the game when adding a cosmetic<br><li>Fixed The Freedom Staff's eagle not glowing when crit-boosted (community fix from Chickenman)<br><li>Fixed missing material parameter for the Tiny Timber (community fix from Chickenman)<br><li>Fixed Disguise Kit / Engineer PDA menu closing when another player's PDA is removed (community fix from cappy)<br><li>Fixed inefficient lookup for item definitions by name (community fix from ficool2)<br><li>Fixed Permafrost, Sawtooth, Outpost, and Snowbank using the wrong images when voting between maps<br><li>Updated Ornamental Orb Unusual effect to fix snow particles on the floor showing up through players<br><li>Updated backpack icon for the Fancy Dress Uniform<br><li>Updated the Captain Kringle<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed rigging issues<br><li>Fixed some clipping issues</ul><li>Updated the Jolly Jacket<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed clipping problems<br><li>Updated textures to fix blending issues<br><li>Updated backpack icon</ul><li>Updated the Chimney Kickers<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Updated rigging to fix a problem with the Demoman<br><li>Updated textures to fix blending issues<br><li>Updated backpack icon</ul><li>Updated cp_outpost<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Blocked a sightline around A<br><li>Adjusted routing around B<br><li>Fixed some stuck spots<br><li>Clipping and lighting improvements</ul><li>Updated cp_metalworks<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Added an updated navmesh. Bots should path properly out of the updated forward spawn. <br><li>Fixed engineers being able to build in certain forward spawns<br><li>Turned the collision off on certain pipes in the garage connector between middle and second<br><li>Adjusted certain ramps to not have gaps or collision issues</ul><li>Updated pl_redwood<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed zipline sounds playing indefinitely in some cases<br><li>Fixed some unintended lines of sight<br><li>Visual fixes and adjustments</ul></ul>",
+        "feedlabel": "Product Update",
+        "date": 1797385140,
+        "feedname": "steam_updates",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1852363463722695",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1852363463722695",
+        "is_external_url": true,
+        "author": "",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>Security and stability improvements\n<li>Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)\n<li>Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)\n<li>Fixed itemtest freezing the game when adding a cosmetic\n<li>Fixed The Freedom Staff's eagle not glowing when crit-boosted (community fix from Chickenman)\n<li>Fixed missing material parameter for the Tiny Timber (community fix from Chickenman)\n<li>Fixed Disguise Kit / Engineer PDA menu closing when another player's PDA is removed (community fix from cappy)\n<li>Fixed inefficient lookup for item definitions by name (community fix from ficool2)\n<li>Fixed Permafrost, Sawtooth, Outpost, and Snowbank using the wrong images when voting between maps\n<li>Updated Ornamental Orb Unusual effect to fix snow particles on the floor showing up through players\n<li>Updated backpack icon for the Fancy Dress Uniform\n<li>Updated the Captain Kringle<ul>\n<li>Fixed rigging issues\n<li>Fixed some clipping issues</ul>\n<li>Updated the Jolly Jacket<ul>\n<li>Fixed clipping problems\n<li>Updated textures to fix blending issues\n<li>Updated backpack icon</ul>\n<li>Updated the Chimney Kickers<ul>\n<li>Updated rigging to fix a problem with the Demoman\n<li>Updated textures to fix blending issues\n<li>Updated backpack icon</ul>\n<li>Updated cp_outpost<ul>\n<li>Blocked a sightline around A\n<li>Adjusted routing around B\n<li>Fixed some stuck spots\n<li>Clipping and lighting improvements</ul>\n<li>Updated cp_metalworks<ul>\n<li>Added an updated navmesh. Bots should path properly out of the updated forward spawn. \n<li>Fixed engineers being able to build in certain forward spawns\n<li>Turned the collision off on certain pipes in the garage connector between middle and second\n<li>Adjusted certain ramps to not have gaps or collision issues</ul>\n<li>Updated pl_redwood<ul>\n<li>Fixed zipline sounds playing indefinitely in some cases\n<li>Fixed some unintended lines of sight\n<li>Visual fixes and adjustments</ul>\n</ul>",
+        "feedlabel": "TF2 Blog",
+        "date": 1797385140,
+        "feedname": "tf2_blog",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
         "gid": "1851729137125385",
         "title": "2027 PUBG Esports: New Competition, New Stories",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125385",
@@ -83,19 +138,6 @@
         "appid": 440
       },
       {
-        "gid": "1851729137121633",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://store.steampowered.com/news/298873/",
-        "is_external_url": false,
-        "author": "Valve",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Security and stability improvements<br><li>Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jittering issues<br></ul>",
-        "feedlabel": "Product Update",
-        "date": 1797031740,
-        "feedname": "steam_updates",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
         "gid": "1851729137119819",
         "title": "PGC 2026 Grand Finals Day 2 is LIVE!!",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119819",
@@ -107,35 +149,6 @@
         "feedname": "steam_community_announcements",
         "feed_type": 1,
         "appid": 578080
-      },
-      {
-        "gid": "1851729137116521",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116521",
-        "is_external_url": true,
-        "author": "erics",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:\n[list]\n[*]Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics\n[*]Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other areas (community fix from Piogre)\n[*]Updated the Patriots Legacy[list]\n[*]Adjusted phong setting\n[*]Updated backpack icon[/list]\n[*]Updated the Bomber Commander[list]\n[*]Fixed issues with textues\n[*]Upated rigging and LODs\n[*]Updated backpack icon[/list]\n[*]Updated pd_nutcracker[list]\n[*]Nutcracker's Voicelines start a few seconds later to avoid getting cut off by the announcer\n[*]Fixed an area portal window fading out at a short distance to stop players hiding behind it\n[*]Improved clipping[/list]\n[*]Updated pl_permafrost[list]\n[*]Fixed an exploit allowing Engineers to build out of bounds near Point B and in a few other spots\n[*]Increased fade distances on several tree and payload track models to prevent them from disappearing prematurely\n[*]Balanced respawn wave times for both teams\n[*]Added a missing func_respawnroomvisualizer to BLU's second spawn\n[*]Adjusted sunlight and ambient shadow lighting to reduce the yellow tint\n[*]Removed unnecessary cover on the stairs inside the small wooden building near Point B\n[*]Minor lighting adjustments in several areas[/list]\n[*]Updated pl_sawtooth[list]\n[*]Fixed tree models using an outdated version\n[*]Fixed a spot the cart could get players stuck in around the D underground area\n[*]Fixed a spot in BLU's last spawn where players could build\n[*]Added door that unlocks after C capture, that prevents RED Snipers from standing in the dumping shack\n[*]3d skybox improvements\n[*]Clipping, detailing and level geometry improvements[/list]\n[*]Updated koth_fjord[list]\n[*]Engineers can no longer build inside the spawn\n[*]Adjusted respawn waves\n[*]Blocked certain sightlines\n[*]Minor visual changes[/list]\n[/list]\n",
-        "feedlabel": "Community Announcements",
-        "date": 1796943024,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 440,
-        "tags": [
-          "patchnotes"
-        ]
-      },
-      {
-        "gid": "1851729137116522",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://store.steampowered.com/news/298588/",
-        "is_external_url": false,
-        "author": "Valve",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics<br><li>Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other areas (community fix from Piogre)<br><li>Updated the Patriots Legacy<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Adjusted phong setting<br><li>Updated backpack icon</ul><li>Updated the Bomber Commander<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed issues with textues<br><li>Upated rigging and LODs<br><li>Updated backpack icon</ul><li>Updated pd_nutcracker<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Nutcracker's Voicelines start a few seconds later to avoid getting cut off by the announcer<br><li>Fixed an area portal window fading out at a short distance to stop players hiding behind it<br><li>Improved clipping</ul><li>Updated pl_permafrost<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed an exploit allowing Engineers to build out of bounds near Point B and in a few other spots<br><li>Increased fade distances on several tree and payload track models to prevent them from disappearing prematurely<br><li>Balanced respawn wave times for both teams<br><li>Added a missing func_respawnroomvisualizer to BLU's second spawn<br><li>Adjusted sunlight and ambient shadow lighting to reduce the yellow tint<br><li>Removed unnecessary cover on the stairs inside the small wooden building near Point B<br><li>Minor lighting adjustments in several areas</ul><li>Updated pl_sawtooth<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed tree models using an outdated version<br><li>Fixed a spot the cart could get players stuck in around the D underground area<br><li>Fixed a spot in BLU's last spawn where players could build<br><li>Added door that unlocks after C capture, that prevents RED Snipers from standing in the dumping shack<br><li>3d skybox improvements<br><li>Clipping, detailing and level geometry improvements</ul><li>Updated koth_fjord<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Engineers can no longer build inside the spawn<br><li>Adjusted respawn waves<br><li>Blocked certain sightlines<br><li>Minor visual changes</ul></ul>",
-        "feedlabel": "Product Update",
-        "date": 1796942940,
-        "feedname": "steam_updates",
-        "feed_type": 0,
-        "appid": 440
       },
       {
         "gid": "1851729137112196",
@@ -229,22 +242,6 @@
         "appid": 570,
         "tags": [
           "patchnotes"
-        ]
-      },
-      {
-        "gid": "1851095567588005",
-        "title": "PGC 2026: Grand Finals Participants Revealed!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567588005",
-        "is_external_url": true,
-        "author": "Eoin",
-        "contents": "[p align=\"start\"]Hello, PUBG Esports fans.[/p][p align=\"start\"]After an intense Qualifying Stage and Survival Stage, the 16 teams competing in the PGC 2026 Grand Finals have been confirmed.[/p][p align=\"start\"][img src=\"https://wstatic-prod-boc.krafton.com/common/news/20261207/C2Skc0sJ.png\" style=\"border-style: none; max-width: 100%; position: relative; display: block; float: none; margin: 5px auto; vertical-align: top;\"][/img][/p][p][/p][h3][b]PGC 2026 Grand Finals Teams[/b][/h3][list][*][p]Four Angry Men (4AM)[/p][/*][*][p]Divine (DN)[/p][/*][*][p]Geekay Esports (GK)[/p][/*][*][p]FULL SENSE (FS)[/p][/*][*][p]Godlike (GodL)[/p][/*][*][p]Twisted Minds (TWIS)[/p][/*][*][p]Sharper Esports (SP)[/p][/*][*][p]JD Gaming (JDG)[/p][/*][*][p]Virtus.pro (VP)[/p][/*][*][p]Falcons (FLC)[/p][/*][*][p]17Gaming (17)[/p][/*][*][p]Natus Vincere (NAVI)[/p][/*][*][p]DN SOOPers (DNS)[/p][/*][*][p]Made in Thailand (MiTH)[/p][/*][*][p]Anyone’s Legend (AL)[/p][/*][*][p]S2G Esports (S2G)[/p][/*][/list][p align=\"start\"] [/p][p align=\"start\"]After taking different paths to reach the final stage, these 16 teams are ready to compete for the championship.[/p][p align=\"start\"]Which team will be crowned the 2026 PUBG Esports Champion? Find out at the Grand Finals![/p][p align=\"start\"] [/p][h2][b]Schedule [/b][/h2][p]Tune in live to earn progress towards Drops![/p][list][*][p][b]Grand Finals Day 1 (December 11):[/b] 11:00 UTC[/p][/*][*][p][b]Grand Finals Day 2 (December 12):[/b] 11:00 UTC[/p][/*][*][p][b]Grand Finals Day 3 (December 13):[/b] 09:00 UTC[/p][/*][/list][p align=\"start\"] [/p][h2][b]Live Broadcast[/b][/h2][list][*][p][b]PUBG Esports Official Website[/b]: [/p][/*][/list][p][url=\"https://pubgesports.com/en\"]https://pubgesports.com/en[/url][/p][p][/p][list][*][p][b]YouTube[/b]: [/p][/*][/list][p][dynamiclink href=\"https://www.youtube.com/pubgesports\"][/dynamiclink][/p][p][/p][list][*][p][b]Twitch[/b]: [/p][/*][/list][p][dynamiclink href=\"https://www.twitch.tv/pubg\"][/dynamiclink][/p][p][/p][p align=\"start\"] [/p][p align=\"start\"][b]Be the #1. Own Your Grounds.[/b][/p]",
-        "feedlabel": "Community Announcements",
-        "date": 1796659362,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 578080,
-        "tags": [
-          "hide_store"
         ]
       },
       {
