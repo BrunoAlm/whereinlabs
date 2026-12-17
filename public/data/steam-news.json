@@ -2,6 +2,35 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1852363463726828",
+        "title": "Counter-Strike 2 Update",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
+        "is_external_url": true,
+        "author": "Vitaliy",
+        "contents": "[p]\\[ SINGAPORE 2026 MAJOR ][/p][list][*][p]Champions Autograph Stickers are now available for purchase in the Major Shop, congratulations to FURIA![/p][/*][*][p]All stickers in the Major Shop are now on sale.[/p][/*][/list][p]\\[ MAPS ][/p][p]Cache[/p][list][*][p]Fixed a pixel gap on ammo crates in Bombsite A[/p][/*][/list][p]Mirage:[/p][list][*][p]Fixed a pixel gap and bullet penetration in Bombsite A[/p][/*][/list][p]Inferno[/p][list][*][p]Adjusted map visibility to prevent disappearing geometry[/p][/*][*][p]Added grenade clips underneath manhole cover[/p][/*][/list][p]\\[ MISC ][/p][list][*][p]Added the next collection of service medals that will become available starting January 1, 2027.[/p][/*][*][p]Stability improvements.[/p][/*][/list]",
+        "feedlabel": "Community Announcements",
+        "date": 1797462593,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 730,
+        "tags": [
+          "patchnotes"
+        ]
+      },
+      {
+        "gid": "1852363463726825",
+        "title": "FURIA, Champions of Singapore",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726825",
+        "is_external_url": true,
+        "author": "Gautam",
+        "contents": "[img]{STEAM_CLAN_LOC_IMAGE}/3381077/12a435309a64d041ae1f50c80b5485f6553342fc.jpg[/img]\nFor the second consecutive Major, FURIA reached the Major Grand Finals in strong form, finishing undefeated in Stage III. And this time, facing Natus Vincere, they would finish the job and capture the organization's first Major Championship.\n\nFURIA would take the first two maps in the best of five series, winning 13:5 and 13:7 on Dust II and Ancient. Natus Vincere battled back on Inferno, winning 13:8, but FURIA were too much on Cache, winning 13:4 to take the series 3-1.\n\nCelebrate FURIA’s Major victory with Champions stickers, now available in-game. And with the Major coming to a close, all PGL Singapore Major stickers are on sale, with Holo and Gold stickers 75% off:\n\n[img]https://clan.fastly.steamstatic.com/images/3381077/b064ac759ca8a98a9bd8a2a8fd59e8997ae6839f.png[/img]\n[h2]2027 Service Medals[/h2]\n2027 Service Medals are on the way! \n\nBeginning January 1, 2027, the newest Service Medal will be available in-game for players who reach Global General (Rank 40) and reset their Profile Rank:\n\n[img]https://clan.fastly.steamstatic.com/images/3381077/7ce64990142ffd345340bb414da5de0561ec4b52.png[/img]\n[h2]Season Five Ends and New Armory Collections[/h2]\nSeason Five of Premier ends on January 11th, which means you still have time rack up those Premier wins. Accounts must have 25 wins and be in good standing at season's end to earn the Premier Season Five Coin.\n\nAnd that's not all! Armory Collections have been marked as last chance in-game and will be replaced in January.\n\nSee you in 2027!",
+        "feedlabel": "Community Announcements",
+        "date": 1797462574,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 730
+      },
+      {
         "gid": "1852363463723369",
         "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/07~12/13)",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723369",
@@ -274,19 +303,6 @@
         "appid": 570
       },
       {
-        "gid": "1851095567571742",
-        "title": "Гейб Ньюэлл хотел продать настоящий нож из Counter-Strike, но разработчики Valve убедили его отказаться от этой идеи",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567571742",
-        "is_external_url": true,
-        "author": "",
-        "contents": "<img src=\"https://i.playground.ru/e/Gtv8Np5dozkDIOuZveMqbQ.png\"/>\n              <br />\n                                                      <p>Уже бывший ведущий инженер Valve Альфред Рейнольдс поговорил с журналистами из Kiwi Talkz и поделился занятными историями о работе с самим Гейбом Ньюэллом. Разработчик проработал в студии с 2002 по 2018 год, поэтому он лично застал период активного развития официального магазина сувенирной продукции Steam. Именно с ним он связывает самый курьезный случае в его карьере, когда компания всерьез задумывалась о выпуске в продажу для фанатов Counter-Strike настоящий боевой нож.</p>                                                                                  <p>Инициатором такой идем выступил лично Гейб Ньюэлл и это случилось ровно тогда, когда в обществе снова на высшем уровне обсуждали негативное влияние видеоигр на молодежь. Появление реального холодного оружия в мерч-шопе грозило катастрофическими репутационными последствиями для Steam. Рейнольдсу пришлось прямо спросить у руководителя, как будет выглядеть компания в глазах общественности, если кто-то из покупателей нанесет реальный вред человеку с помощью фирменного клинка Valve. Инженер поинтересовался практической пользой такого шага для бизнеса, после чего Гейб Ньюэлл сразу согласился с очевидной опасностью затеи и мгновенно свернул обсуждение рискованного товара.</p>                                                        <p>По словам бывшего сотрудника, глава корпорации регулярно предлагал необычные и порой абсурдные идеи, но при этом он никогда не проявлял упрямства перед разумными аргументами команды. Рейнольдс подчеркнул, что Ньюэлл всегда с большим уважением принимал конструктивную критику коллег и вовремя отступал, хотя в действительно важных для развития индустрии вопросах он умел проявлять непоколебимую настойчивость.</p>",
-        "feedlabel": "PlayGround.ru - официальная группа",
-        "date": 1796280561,
-        "feedname": "PlayGround.ru - официальная группа",
-        "feed_type": 0,
-        "appid": 730
-      },
-      {
         "gid": "1851095567570780",
         "title": "The Dark Carnival Returns: Cosmic Chaos is Here",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570780",
@@ -333,22 +349,6 @@
           "ModAct_1894963720_1796151280_0",
           "ModAct_1878895840_1796417175_4",
           "mod_require_rereview"
-        ]
-      },
-      {
-        "gid": "1849827110444052",
-        "title": "Counter-Strike 2 Update",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052",
-        "is_external_url": true,
-        "author": "Vitaliy",
-        "contents": "[p]\\[ MAPS ][/p][p]Cobblestone[/p][list][*][p]Fixed a spot in princess tower where the bomb could be thrown out of reach[/p][/*][*][p]Fixed some bad wall bang locations[/p][/*][*][p]Fixes for smoother player movement throughout the level[/p][/*][*][p]Fixed some bad boosts and walkable ledges[/p][/*][*][p]Fixed a location at B where grenades could fall through the world[/p][/*][*][p]Fixed various gaps in the world[/p][/*][/list][p]\\[ MISC ][/p][list][*][p]Fixed third-person silent reload animations to play at correct speed[/p][/*][*][p]Various stability improvements[/p][/*][/list]",
-        "feedlabel": "Community Announcements",
-        "date": 1795474927,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 730,
-        "tags": [
-          "patchnotes"
         ]
       },
       {
