@@ -6,6 +6,38 @@
   "category": [],
   "items": [
     {
+      "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam.</p> <p><a href=\"https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+      "author": {
+        "$text": "Connor Makar",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1797585430000,
+      "created": 1797585430000,
+      "category": [
+        "Guild Wars 3",
+        "MMO",
+        "MMORPG",
+        "Multiplayer Competitive",
+        "PC",
+        "PS5",
+        "Third person"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
       "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
       "description": "<img src=\"https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>One of the biggest reveals during The Game Awards 2026 <a href=\"https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026\">was, of course, Injustice 3</a>, with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter. In the wake of this announcement, fighting game fans are looking back at the series' most wild and madcap moments.</p> <p><a href=\"https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series\">Read more</a></p>",
       "link": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
@@ -3984,52 +4016,6 @@
         "thumbnail": {
           "medium": "image",
           "url": "https://assetsio.gnwcdn.com/wolverine-classic-cowl-adamantium-claws.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/brickstation-lego-playstation-2.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>The biggest drawback of the <a href=\"https://www.eurogamer.net/lego-playstation-sony-state-of-play\">Lego PlayStation kit released earlier this year</a> is that for all it looks like the real thing, it doesn't play games. But a new invention called BrickStation allows you to change that.</p> <p><a href=\"https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
-      "author": {
-        "$text": "Robert Purchese",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796403460000,
-      "created": 1796403460000,
-      "category": [
-        "Action Adventure",
-        "Android",
-        "Capcom",
-        "Crash Bandicoot",
-        "Game Boy Color",
-        "Konami",
-        "Naughty Dog",
-        "Nintendo GameCube",
-        "Platformer",
-        "PlayStation Vita",
-        "PS1",
-        "PS3",
-        "PS5",
-        "PSP",
-        "Puzzle",
-        "Resident Evil",
-        "Single Player",
-        "Sony Computer Entertainment",
-        "Sony PlayStation",
-        "The LEGO Group",
-        "Third person"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/brickstation-lego-playstation-2.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/brickstation-lego-playstation-2.jpg?width=690&quality=85&format=jpg&auto=webp"
         }
       }
     }
