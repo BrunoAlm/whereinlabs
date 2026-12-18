@@ -2,6 +2,32 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1852363463738098",
+        "title": "CALL OF DUTY®: MODERN WARFARE® 4 - Free Trial",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738098",
+        "is_external_url": true,
+        "author": "ATVI_Dov",
+        "contents": "[p]For a limited time from December 18th to December 21st, play the first two Campaign missions, a select Multiplayer playlist in the iconic Call of Duty® first-person shooter experience and the full DMZ extraction experience in Call of Duty®: Modern Warfare® 4 for FREE.[/p][p][/p][p] [b]PLAY FREE NOW[/b][/p][p][/p][p][url=\"https://store.steampowered.com/app/4435490/Call_of_Duty_Modern_Warfare_4/\"]Call of Duty®: Modern Warfare® 4[/url][/p]",
+        "feedlabel": "Community Announcements",
+        "date": 1797613236,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 1938090
+      },
+      {
+        "gid": "1852363463736978",
+        "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1852363463736978",
+        "is_external_url": true,
+        "author": "Rick Lane",
+        "contents": "<img src=\"https://cdn.mos.cms.futurecdn.net/bV3F7nx2W39gwhYQHBNvCi-1920-80.jpg\"/><br><br>\n                Several restoration projects for Destiny and <a href=\"https://www.pcgamer.com/uk/destiny-2/\">Destiny 2</a> have halted development after meetings with Bungie to discuss the game's future. In all cases, these projects say the shut down was their own decision and not due to pressure or legal threats from the studio...\n                <a href=\"https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/?utm_source=steam&utm_medium=referral\" target=\"_blank\">Read more.</a>",
+        "feedlabel": "PC Gamer",
+        "date": 1797597540,
+        "feedname": "PC Gamer",
+        "feed_type": 0,
+        "appid": 1085660
+      },
+      {
         "gid": "1852363463734131",
         "title": "Activision Winter Sale 2026",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734131",
@@ -368,19 +394,6 @@
         ]
       },
       {
-        "gid": "1849458702693904",
-        "title": "Steam Global Top Sellers for week of 10 Nov — 17 November 2026",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1849458702693904",
-        "is_external_url": true,
-        "author": "SteamDB",
-        "contents": "<a href=\"https://steamdb.info/topsellers/2026W47/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"><img src=\"https://steamdb.info/topsellers/2026W47.png\"></a><ol><li><a href=\"https://steamdb.info/app/227300/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Euro Truck Simulator 2</a></li><li><a href=\"https://steamdb.info/app/4435490/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Call of Duty®: Modern Warfare® 4</a></li><li><a href=\"https://steamdb.info/app/2406770/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Bodycam</a></li><li><a href=\"https://steamdb.info/app/4115450/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Phantom Blade Zero</a></li><li><a href=\"https://steamdb.info/app/4530370/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Football Manager 27</a></li><li><a href=\"https://steamdb.info/app/3809270/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Euro Truck Simulator 2 - Coaches</a></li><li><a href=\"https://steamdb.info/app/4080220/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">EA SPORTS FC™ 27</a></li><li><a href=\"https://steamdb.info/app/3796990/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Euro Truck Simulator 2 - Iceland</a></li><li><a href=\"https://steamdb.info/app/1675200/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Steam Deck</a></li><li><a href=\"https://steamdb.info/app/1938090/charts/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">Call of Duty®</a></li></ol><br><i>* excluding free to play games</i><br><a href=\"https://steamdb.info/topsellers/2026W47/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\">View top 100 on SteamDB</a>",
-        "feedlabel": "SteamDB",
-        "date": 1794906000,
-        "feedname": "SteamDB",
-        "feed_type": 0,
-        "appid": 227300
-      },
-      {
         "gid": "1849192144182423",
         "title": "Forbes: Haven Studios понижена до команды поддержки Bungie",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1849192144182423",
@@ -403,19 +416,6 @@
         "feedlabel": "PlayGround.ru - официальная группа",
         "date": 1793304228,
         "feedname": "PlayGround.ru - официальная группа",
-        "feed_type": 0,
-        "appid": 1085660
-      },
-      {
-        "gid": "1847920302235848",
-        "title": "Destiny 2 unvaulting update: It sure sounds like the original Destiny is finally coming to PC",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1847920302235848",
-        "is_external_url": true,
-        "author": "Andy Chalk",
-        "contents": "<img src=\"https://cdn.mos.cms.futurecdn.net/hNFdy9QWLnANQi7KxgQvg6-1920-80.jpg\"/><br><br>\n                ..\n                <a href=\"https://www.pcgamer.com/games/fps/destiny-2-unvaulting-update-it-sure-sounds-like-the-original-destiny-is-finally-coming-to-pc/?utm_source=steam&utm_medium=referral\" target=\"_blank\">Read more.</a>",
-        "feedlabel": "PC Gamer",
-        "date": 1793296672,
-        "feedname": "PC Gamer",
         "feed_type": 0,
         "appid": 1085660
       }
