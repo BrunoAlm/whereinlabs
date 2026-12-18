@@ -7,12 +7,17 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738098",
         "is_external_url": true,
         "author": "ATVI_Dov",
-        "contents": "[p]For a limited time from December 18th to December 21st, play the first two Campaign missions, a select Multiplayer playlist in the iconic Call of Duty® first-person shooter experience and the full DMZ extraction experience in Call of Duty®: Modern Warfare® 4 for FREE.[/p][p][/p][p] [b]PLAY FREE NOW[/b][/p][p][/p][p][url=\"https://store.steampowered.com/app/4435490/Call_of_Duty_Modern_Warfare_4/\"]Call of Duty®: Modern Warfare® 4[/url][/p]",
+        "contents": "[p]For a limited time from December 18th to December 21st, play the first two Campaign missions, a select Multiplayer playlist in the iconic Call of Duty® first-person shooter experience and the full DMZ extraction experience in Call of Duty®: Modern Warfare® 4 for FREE.[/p][p][/p][h1] [b]PLAY FREE NOW\n[/b][/h1][previewyoutube=\"HvL6mwhTRGY;full\"][/previewyoutube][p][/p][p][url=\"https://store.steampowered.com/app/4435490/Call_of_Duty_Modern_Warfare_4/\"]Call of Duty®: Modern Warfare® 4[/url][/p]",
         "feedlabel": "Community Announcements",
         "date": 1797613236,
         "feedname": "steam_community_announcements",
         "feed_type": 1,
-        "appid": 1938090
+        "appid": 1938090,
+        "tags": [
+          "mod_reviewed",
+          "ModAct_770318842_1797613906_0",
+          "mod_require_rereview"
+        ]
       },
       {
         "gid": "1852363463736978",
