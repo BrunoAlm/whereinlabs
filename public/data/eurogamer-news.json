@@ -6,6 +6,40 @@
   "category": [],
   "items": [
     {
+      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>The ground-up remake of <a href=\"https://www.eurogamer.net/games/bioshock\">BioShock</a> has passed 1 million wishlists, less than a week after it was <a href=\"https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer\">revealed at The Game Awards</a>.</p> <p><a href=\"https://www.eurogamer.net/bioshock-remake-1-million-wishlists\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "author": {
+        "$text": "Vikki Blake",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1797697870000,
+      "created": 1797697870000,
+      "category": [
+        "2K",
+        "Action Adventure",
+        "BioShock Remake",
+        "PC",
+        "PS5",
+        "remakes",
+        "Shooter",
+        "Wishlisted",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
       "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
       "description": "<img src=\"https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>Call of Duty: Modern Warfare 4 is free to play from now until 21st December.</p> <p><a href=\"https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz\">Read more</a></p>",
       "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
@@ -3955,54 +3989,6 @@
         "thumbnail": {
           "medium": "image",
           "url": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=690&quality=85&format=jpg&auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/overwatch\">Overwatch</a> is continuing its hot streak of unexpected collaborations, this time with an upcoming Fallout crossover that should be landing during the shooter's Season 6: Chasing Shadows.</p> <p><a href=\"https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
-      "author": {
-        "$text": "Kaan Serin",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796674690000,
-      "created": 1796674690000,
-      "category": [
-        "Activision Blizzard",
-        "Bethesda Game Studios",
-        "Bethesda Softworks",
-        "Blizzard Entertainment",
-        "Fallout 4",
-        "First person",
-        "Multiplayer Competitive",
-        "Multiplayer Cooperative",
-        "Nintendo Switch",
-        "Nintendo Switch 2",
-        "Overwatch",
-        "Overwatch (2026)",
-        "PC",
-        "PS4",
-        "PS5",
-        "RPG",
-        "Shooter",
-        "Single Player",
-        "Square Enix",
-        "Strategy",
-        "Third person",
-        "Xbox One",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/Overwatch-Hudson.png?width=690&quality=85&format=jpg&auto=webp"
         }
       }
     }
