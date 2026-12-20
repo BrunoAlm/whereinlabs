@@ -6,6 +6,34 @@
   "category": [],
   "items": [
     {
+      "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>Just 10 percent of all playtime on Steam this year went to games released in 2026.</p> <p><a href=\"https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "author": {
+        "$text": "Vikki Blake",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1797787090000,
+      "created": 1797787090000,
+      "category": [
+        "PC",
+        "Steam",
+        "Valve"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
       "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
       "description": "<img src=\"https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person.</p> <p><a href=\"https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal\">Read more</a></p>",
       "link": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
@@ -3949,49 +3977,6 @@
         "thumbnail": {
           "medium": "image",
           "url": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>Rockstar just released a new <a href=\"https://www.eurogamer.net/gta-6-walkthrough\">Grand Theft Auto 6</a> patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions.</p> <p><a href=\"https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
-      "author": {
-        "$text": "Sherif Saed",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796732490000,
-      "created": 1796732490000,
-      "category": [
-        "Action Adventure",
-        "First person",
-        "Full product",
-        "Grand Theft Auto 6",
-        "Modern Day",
-        "Multiplayer Competitive",
-        "Multiplayer Cooperative",
-        "Open World",
-        "PS5",
-        "Racing",
-        "Rockstar Games",
-        "Rockstar North",
-        "Shooter",
-        "Shooter: Third Person",
-        "Single Player",
-        "Take-Two Interactive",
-        "Third person",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&quality=85&format=jpg&auto=webp"
         }
       }
     }
