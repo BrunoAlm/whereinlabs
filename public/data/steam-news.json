@@ -120,19 +120,6 @@
         ]
       },
       {
-        "gid": "1852363463722685",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://store.steampowered.com/news/299505/",
-        "is_external_url": false,
-        "author": "Valve",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Security and stability improvements<br><li>Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)<br><li>Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)<br><li>Fixed itemtest freezing the game when adding a cosmetic<br><li>Fixed The Freedom Staff's eagle not glowing when crit-boosted (community fix from Chickenman)<br><li>Fixed missing material parameter for the Tiny Timber (community fix from Chickenman)<br><li>Fixed Disguise Kit / Engineer PDA menu closing when another player's PDA is removed (community fix from cappy)<br><li>Fixed inefficient lookup for item definitions by name (community fix from ficool2)<br><li>Fixed Permafrost, Sawtooth, Outpost, and Snowbank using the wrong images when voting between maps<br><li>Updated Ornamental Orb Unusual effect to fix snow particles on the floor showing up through players<br><li>Updated backpack icon for the Fancy Dress Uniform<br><li>Updated the Captain Kringle<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed rigging issues<br><li>Fixed some clipping issues</ul><li>Updated the Jolly Jacket<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed clipping problems<br><li>Updated textures to fix blending issues<br><li>Updated backpack icon</ul><li>Updated the Chimney Kickers<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Updated rigging to fix a problem with the Demoman<br><li>Updated textures to fix blending issues<br><li>Updated backpack icon</ul><li>Updated cp_outpost<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Blocked a sightline around A<br><li>Adjusted routing around B<br><li>Fixed some stuck spots<br><li>Clipping and lighting improvements</ul><li>Updated cp_metalworks<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Added an updated navmesh. Bots should path properly out of the updated forward spawn. <br><li>Fixed engineers being able to build in certain forward spawns<br><li>Turned the collision off on certain pipes in the garage connector between middle and second<br><li>Adjusted certain ramps to not have gaps or collision issues</ul><li>Updated pl_redwood<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed zipline sounds playing indefinitely in some cases<br><li>Fixed some unintended lines of sight<br><li>Visual fixes and adjustments</ul></ul>",
-        "feedlabel": "Product Update",
-        "date": 1797385140,
-        "feedname": "steam_updates",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
         "gid": "1852363463722695",
         "title": "Team Fortress 2 Update Released",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1852363463722695",
@@ -142,6 +129,19 @@
         "feedlabel": "TF2 Blog",
         "date": 1797385140,
         "feedname": "tf2_blog",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1852363463722685",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://store.steampowered.com/news/299505/",
+        "is_external_url": false,
+        "author": "Valve",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Security and stability improvements<br><li>Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)<br><li>Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)<br><li>Fixed itemtest freezing the game when adding a cosmetic<br><li>Fixed The Freedom Staff's eagle not glowing when crit-boosted (community fix from Chickenman)<br><li>Fixed missing material parameter for the Tiny Timber (community fix from Chickenman)<br><li>Fixed Disguise Kit / Engineer PDA menu closing when another player's PDA is removed (community fix from cappy)<br><li>Fixed inefficient lookup for item definitions by name (community fix from ficool2)<br><li>Fixed Permafrost, Sawtooth, Outpost, and Snowbank using the wrong images when voting between maps<br><li>Updated Ornamental Orb Unusual effect to fix snow particles on the floor showing up through players<br><li>Updated backpack icon for the Fancy Dress Uniform<br><li>Updated the Captain Kringle<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed rigging issues<br><li>Fixed some clipping issues</ul><li>Updated the Jolly Jacket<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed clipping problems<br><li>Updated textures to fix blending issues<br><li>Updated backpack icon</ul><li>Updated the Chimney Kickers<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Updated rigging to fix a problem with the Demoman<br><li>Updated textures to fix blending issues<br><li>Updated backpack icon</ul><li>Updated cp_outpost<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Blocked a sightline around A<br><li>Adjusted routing around B<br><li>Fixed some stuck spots<br><li>Clipping and lighting improvements</ul><li>Updated cp_metalworks<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Added an updated navmesh. Bots should path properly out of the updated forward spawn. <br><li>Fixed engineers being able to build in certain forward spawns<br><li>Turned the collision off on certain pipes in the garage connector between middle and second<br><li>Adjusted certain ramps to not have gaps or collision issues</ul><li>Updated pl_redwood<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed zipline sounds playing indefinitely in some cases<br><li>Fixed some unintended lines of sight<br><li>Visual fixes and adjustments</ul></ul>",
+        "feedlabel": "Product Update",
+        "date": 1797385140,
+        "feedname": "steam_updates",
         "feed_type": 0,
         "appid": 440
       },
