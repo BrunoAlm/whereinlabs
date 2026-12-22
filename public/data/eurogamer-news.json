@@ -6,6 +6,84 @@
   "category": [],
   "items": [
     {
+      "title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-22-143452.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>Good news Zelda fans! A proper trailer for The Legend of Zelda film has been shown during today's Nintendo Direct, alongside more cast reveals and a touching tribute for late actor Sam Neill, who stars in the film, by Nintendo legend <a href=\"https://www.eurogamer.net/personas/shigeru-miyamoto\">Shigeru Miyamoto</a>.</p> <p><a href=\"https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
+      "author": {
+        "$text": "Connor Makar",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1797950260000,
+      "created": 1797950260000,
+      "category": [
+        "Action Adventure",
+        "Bird view / Isometric",
+        "Classic NES Series - The Legend of Zelda",
+        "Nintendo",
+        "Nintendo GBA",
+        "RPG",
+        "Single Player",
+        "The Legend of Zelda (2027)"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-22-143452.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-22-143452.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
+      "title": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/marathon-shells-header.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>Marathon recently entered into a new era, and Bungie appears to have made the right call. The release of <a href=\"https://www.eurogamer.net/marathon-vault-breaker-pve-mode-details-gameplay\">the game's massive Symbiosis update</a> marked a new beginning for the struggling extraction shooter, turning it from an exclusively PvPvE experience into one that caters to Bungie's longtime PvE fans, and even purely-PvP players.</p> <p><a href=\"https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+      "author": {
+        "$text": "Sherif Saed",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1797949610000,
+      "created": 1797949610000,
+      "category": [
+        "Action Adventure",
+        "Activision",
+        "Activision Blizzard",
+        "Bungie",
+        "Destiny 2",
+        "First person",
+        "Marathon (2026)",
+        "MMORPG",
+        "Multiplayer Competitive",
+        "Multiplayer Cooperative",
+        "PC",
+        "PS4",
+        "PS5",
+        "RPG",
+        "Shooter",
+        "Single Player",
+        "Stadia",
+        "Third person",
+        "Xbox One",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/marathon-shells-header.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/marathon-shells-header.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
       "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
       "description": "<img src=\"https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&quality=85&format=jpg&auto=webp\" /> <p><a href=\"https://www.eurogamer.net/games/bioshock\">BioShock</a> lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas.</p> <p><a href=\"https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k\">Read more</a></p>",
       "link": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
@@ -3915,113 +3993,6 @@
         "thumbnail": {
           "medium": "image",
           "url": "https://assetsio.gnwcdn.com/control-resonant-action-combat-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>CD Projekt Red, one of the world's largest and most successful game developers, is reportedly developing AI-based tools to improve its efficiency. However, the company insisted that everything the player sees in its games will be \"created by people for people\".</p> <p><a href=\"https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
-      "author": {
-        "$text": "Sherif Saed",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796910790000,
-      "created": 1796910790000,
-      "category": [
-        "Action Adventure",
-        "AI",
-        "Blockbuster",
-        "CD Projekt",
-        "CD Projekt RED",
-        "Cyberpunk 2",
-        "Open World",
-        "PC",
-        "PS5",
-        "RPG",
-        "RPG: Action",
-        "Science Fiction",
-        "Shooter: RPG Shooter",
-        "Single Player",
-        "Story Rich",
-        "The Witcher IV",
-        "Third person",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here.</p> <p><a href=\"https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
-      "author": {
-        "$text": "Robert Purchese",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796907300000,
-      "created": 1796907300000,
-      "category": [
-        "Action Adventure",
-        "Aspyr",
-        "Blockbuster",
-        "CD Projekt",
-        "CD Projekt RED",
-        "Embracer Group",
-        "Fighting",
-        "First person",
-        "Full product",
-        "Grand Theft Auto 6",
-        "Indie",
-        "Injustice 3",
-        "Judas",
-        "Lucasfilm Games",
-        "Meridian4",
-        "Modern Day",
-        "Multiplayer Competitive",
-        "Multiplayer Cooperative",
-        "NetherRealm Studios",
-        "Open World",
-        "PC",
-        "Point and Click",
-        "PS5",
-        "Puzzle",
-        "Racing",
-        "Rockstar Games",
-        "Rockstar North",
-        "RPG",
-        "Saber Interactive",
-        "Shooter",
-        "Shooter: Third Person",
-        "Side view",
-        "Single Player",
-        "Star Wars: Knights of the Old Republic Remake",
-        "Take-Two Interactive",
-        "The Game Awards 2026",
-        "The Witcher IV",
-        "Third person",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=690&quality=85&format=jpg&auto=webp"
         }
       }
     }
