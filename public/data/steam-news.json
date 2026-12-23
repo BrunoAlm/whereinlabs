@@ -2,6 +2,19 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1852363463754117",
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/14~12/20)",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754117",
+        "is_external_url": true,
+        "author": "[****] UZI",
+        "contents": "[img]{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png[/img]\n\n[h2][url=https://pubg.com/news/11543]Read the full announcement here![/url][/h2]",
+        "feedlabel": "Community Announcements",
+        "date": 1798009214,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 578080
+      },
+      {
         "gid": "1852363463749395",
         "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1852363463749395",
@@ -264,19 +277,6 @@
         "feedname": "steam_community_announcements",
         "feed_type": 1,
         "appid": 570
-      },
-      {
-        "gid": "1851729137109291",
-        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/30~12/6)",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109291",
-        "is_external_url": true,
-        "author": "[****] UZI",
-        "contents": "[img]{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png[/img]\n\n[h2][url=https://pubg.com/news/11488]Read the full announcement here![/url][/h2]",
-        "feedlabel": "Community Announcements",
-        "date": 1796799642,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 578080
       },
       {
         "gid": "1851729137109201",
