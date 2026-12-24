@@ -6,6 +6,191 @@
   "category": [],
   "items": [
     {
+      "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games.</p> <p><a href=\"https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+      "author": {
+        "$text": "Sherif Saed",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1798116070000,
+      "created": 1798116070000,
+      "category": [
+        "Action Adventure",
+        "Capcom",
+        "Dragon's Dogma 2: Dark Arisen",
+        "Fantasy",
+        "First person",
+        "Hack & Slash",
+        "Horror",
+        "Nintendo Switch 2",
+        "Onimusha: Way of the Sword",
+        "Open World",
+        "PC",
+        "Pragmata",
+        "PS5",
+        "Puzzle",
+        "Resident Evil Requiem",
+        "RPG",
+        "RPG: Action",
+        "RPG: Hack & Slash",
+        "Shooter",
+        "Single Player",
+        "Survival & Crafting",
+        "Third person",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
+      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/brotato1.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>As 2026 comes to a close, AI-powered malware attacks have taken  two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair.</p> <p><a href=\"https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "author": {
+        "$text": "Connor Makar",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1798116010000,
+      "created": 1798116010000,
+      "category": [
+        "Android",
+        "Arcade",
+        "Bird view / Isometric",
+        "Blobfish",
+        "Brotato",
+        "Fighting",
+        "Indie",
+        "iOS",
+        "Mac",
+        "Multiplayer Competitive",
+        "Multiplayer Cooperative",
+        "Nintendo Switch",
+        "PC",
+        "PS4",
+        "PS5",
+        "RPG",
+        "Shooter",
+        "Single Player",
+        "Xbox One",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/brotato1.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/brotato1.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
+      "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online.</p> <p><a href=\"https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "author": {
+        "$text": "Connor Makar",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1798106450000,
+      "created": 1798106450000,
+      "category": [
+        "Action Adventure",
+        "Black Desert Online",
+        "Crimson Desert",
+        "Daum",
+        "Mac",
+        "MMORPG",
+        "Multiplayer Competitive",
+        "Multiplayer Cooperative",
+        "PC",
+        "Pearl Abyss",
+        "PS4",
+        "PS5",
+        "RPG",
+        "Simulation",
+        "Single Player",
+        "Strategy",
+        "Third person",
+        "Xbox One",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
+      "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Some <a href=\"https://www.eurogamer.net/games/fortnite\">Fortnite</a> players have started receiving refunds as a result of a legal settlement between Epic Games and  the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\".</p> <p><a href=\"https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+      "author": {
+        "$text": "Sherif Saed",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1798106140000,
+      "created": 1798106140000,
+      "category": [
+        "Action Adventure",
+        "Android",
+        "Epic Games",
+        "First person",
+        "Fortnite",
+        "FTC",
+        "iOS",
+        "Mac",
+        "Multiplayer Competitive",
+        "Multiplayer Cooperative",
+        "Nintendo Switch",
+        "Nintendo Switch 2",
+        "PC",
+        "PS4",
+        "PS5",
+        "RPG",
+        "Shooter",
+        "Simulation",
+        "Single Player",
+        "Strategy",
+        "Third person",
+        "Xbox One",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
       "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
       "description": "<img src=\"https://assetsio.gnwcdn.com/chadley-ff7.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>To make amends for anyone who had to suffer through two long games worth of Chadley - the <a href=\"https://www.eurogamer.net/final-fantasy-7-remake-review-a-faithful-remake-with-a-few-missteps-along-the-way\">Final Fantasy 7 Remake</a> trilogy's android intern, who absolutely sucks - <a href=\"https://www.eurogamer.net/games/final-fantasy-vii-revelation\">Final Fantasy 7 Revelation</a> is finally letting folks choose how often they're interrupted by its AI NPCs.</p> <p><a href=\"https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance\">Read more</a></p>",
       "link": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
@@ -3856,152 +4041,6 @@
         "thumbnail": {
           "medium": "image",
           "url": "https://assetsio.gnwcdn.com/HZOcJ9casAAFA5d.jpeg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/tomb-raider-legacy-of-atlantis-story-1796869345818.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Another slick looking trailer has been shown off at The Game Awards, this time for Tomb Raider: Legacy of Atlantis. This new trailer focused on gameplay, taking us through a variety of locations that should be familiar to anyone that knows the original game in the Lara Croft canon.</p> <p><a href=\"https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
-      "author": {
-        "$text": "Dom Peppiatt",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796957230000,
-      "created": 1796957230000,
-      "category": [
-        "Action Adventure",
-        "Amazon Games",
-        "Crystal Dynamics",
-        "Fantasy",
-        "Flying Wild Hog",
-        "Nintendo Switch 2",
-        "PC",
-        "Platformer",
-        "PS5",
-        "Puzzle",
-        "Shooter: Third Person",
-        "Single Player",
-        "Third person",
-        "Tomb Raider: Legacy of Atlantis",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/tomb-raider-legacy-of-atlantis-story-1796869345818.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/tomb-raider-legacy-of-atlantis-story-1796869345818.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/lotr-legolas-3.jpeg?width=690&quality=85&format=jpg&auto=webp\" /> <p>\nLord of the Rings: Legolas has been announced, and it's being developed by Tomb Raider: Legacy of Atlantis and Marvel's Avengers studio Crystal Dynamics.\n</p> <p><a href=\"https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
-      "author": {
-        "$text": "Chris Tapsell",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796955930000,
-      "created": 1796955930000,
-      "category": "The Game Awards 2026",
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/lotr-legolas-3.jpeg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/lotr-legolas-3.jpeg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Resident Evil director Shinji Mikami unveils his latest project and it's just one of three in the works at his new studio",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/project-sanguis-header.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Shinji Mikami, the legendary developer best known as director of the original Resident Evil and 2005's seminal <a href=\"https://www.eurogamer.net/games/resident-evil-4\">Resident Evil 4</a>, has announced his brand-new game: Project Sanguis.</p> <p><a href=\"https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
-      "author": {
-        "$text": "Matt Wales",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796955130000,
-      "created": 1796955130000,
-      "category": [
-        "Action Adventure",
-        "Bethesda Softworks",
-        "Hack & Slash",
-        "Hi-Fi Rush",
-        "Krafton",
-        "PC",
-        "Platformer",
-        "PS3",
-        "PS4",
-        "PS5",
-        "Puzzle",
-        "Rhythm",
-        "Shooter",
-        "Single Player",
-        "Tango Gameworks",
-        "The Evil Within",
-        "The Game Awards 2026",
-        "Third person",
-        "Xbox 360",
-        "Xbox One",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/project-sanguis-header.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/project-sanguis-header.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Forza Horizon veterans' story-led racing game Clutch gets a release date",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/clutch-header.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Clutch, the story-led open-world racing game from a team of former <a href=\"https://www.eurogamer.net/games/forza-horizon\">Forza Horizon</a> devs, has a release date. It's being released 8th March on PC, PS5, and Xbox Series S/X.</p> <p><a href=\"https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game",
-      "author": {
-        "$text": "Robert Purchese",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796955120000,
-      "created": 1796955120000,
-      "category": [
-        "Clutch",
-        "Game Factory Interactive",
-        "PC",
-        "PS3",
-        "PS5",
-        "Racing",
-        "Racing Arcade",
-        "Single Player",
-        "Targem Games",
-        "Third person",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/clutch-header.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/clutch-header.jpg?width=690&quality=85&format=jpg&auto=webp"
         }
       }
     }
