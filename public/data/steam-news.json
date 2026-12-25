@@ -2,6 +2,32 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1852363463761657",
+        "title": "В Bungie назвали возвращение старого контента в Destiny 2 работой над ошибками, а не \"спасением\" игры",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463761657",
+        "is_external_url": true,
+        "author": "",
+        "contents": "<img src=\"https://i.playground.ru/e/TiduZiOzmY4c94bdJHrRiw.webp\"/>\n              <br />\n                                                                                <p>Студия Bungie объяснила причины, по которым решила вернуть в Destiny 2 ранее убранные из игры сюжетные кампании и рейды. По словам разработчиков, этот шаг призван восстановить справедливость по отношению к сообществу, а не экстренно реанимировать франшизу.</p>                                                        <p>Руководитель отдела коммуникаций Дилан Гафнер подчеркнул, что команда стремится сделать правильный выбор для фанатов, пока параллельно занимается будущими релизами:</p>                                                        <p>«Цель возвращения этого контента — не \"спасти франшизу\". Мы делаем то, что правильно для игроков, пока готовимся к нашему будущему. Мировое господство требует времени. Надеюсь, это подарит приятные впечатления, пока все ждут грядущих новинок», — заявил Гафнер.</p>                                                        <p>Впервые планы по восстановлению архивного контента были озвучены в сентябре 2026 года, спустя три месяца после выхода последнего крупного апдейта. Тогда руководитель продукта Джош Дин отметил, что старые сюжетные главы — это «нечто, по праву принадлежащее сообществу».</p>                                                        <p>В творческой команде официально признали, что прошлые решения отправлять материалы в так называемое «Хранилище контента» были ошибочными. Разработчики заверили, что обновят все возвращаемые активности, приведя их к современным стандартам стабильности и качества геймплея.</p>",
+        "feedlabel": "PlayGround.ru - официальная группа",
+        "date": 1798177563,
+        "feedname": "PlayGround.ru - официальная группа",
+        "feed_type": 0,
+        "appid": 1085660
+      },
+      {
+        "gid": "1852363463761595",
+        "title": "Forbes: Destiny вновь становится главной франшизой Bungie",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1852363463761595",
+        "is_external_url": true,
+        "author": "Deacon",
+        "contents": "<img src=\"https://gamemag.ru/images/cache/News/News202679/9300c2191a-2_1390x600.webp\" alt=\"\"><p><strong>Bungie</strong> может начать перебрасывать сотрудников с <strong>Marathon</strong> обратно на <strong>Destiny</strong>, чтобы ускорить возрождение научно-фантастической франшизы. Об этом пишет журналист <strong>Forbes Пол Тасси</strong>, известный своими инсайдами о внутренней кухне разработчиков.</p>",
+        "feedlabel": "Gamemag.ru",
+        "date": 1798143900,
+        "feedname": "Gamemag.ru",
+        "feed_type": 0,
+        "appid": 1085660
+      },
+      {
         "gid": "1852363463756878",
         "title": "Team Fortress 2 Update Released",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463756878",
@@ -15,19 +41,6 @@
         "appid": 440
       },
       {
-        "gid": "1852363463756877",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://store.steampowered.com/news/300785/",
-        "is_external_url": false,
-        "author": "Valve",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed some map scripts not being able to read certain player information<br><li>Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)<br><li>Updated Boreal Maelstrom Unusual effect to fix an issue with the materials<br><li>Updated the Company Gift Unusual effect to fix visibility in bright areas<br><li>Updated the Smokey Sombrero to fix RED and BLU paint region inconsistencies<br><li>Updated the Captain Kringle to fix a problem with the rigging<br><li>Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jitter issues<br><li>Updated/Added some tournament medals<br></ul>",
-        "feedlabel": "Product Update",
-        "date": 1798057320,
-        "feedname": "steam_updates",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
         "gid": "1852363463756886",
         "title": "Team Fortress 2 Update Released",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1852363463756886",
@@ -37,6 +50,19 @@
         "feedlabel": "TF2 Blog",
         "date": 1798057320,
         "feedname": "tf2_blog",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1852363463756877",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://store.steampowered.com/news/300785/",
+        "is_external_url": false,
+        "author": "Valve",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed some map scripts not being able to read certain player information<br><li>Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)<br><li>Updated Boreal Maelstrom Unusual effect to fix an issue with the materials<br><li>Updated the Company Gift Unusual effect to fix visibility in bright areas<br><li>Updated the Smokey Sombrero to fix RED and BLU paint region inconsistencies<br><li>Updated the Captain Kringle to fix a problem with the rigging<br><li>Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jitter issues<br><li>Updated/Added some tournament medals<br></ul>",
+        "feedlabel": "Product Update",
+        "date": 1798057320,
+        "feedname": "steam_updates",
         "feed_type": 0,
         "appid": 440
       },
@@ -172,15 +198,15 @@
         ]
       },
       {
-        "gid": "1852363463722695",
+        "gid": "1852363463722685",
         "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1852363463722695",
-        "is_external_url": true,
-        "author": "",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>Security and stability improvements\n<li>Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)\n<li>Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)\n<li>Fixed itemtest freezing the game when adding a cosmetic\n<li>Fixed The Freedom Staff's eagle not glowing when crit-boosted (community fix from Chickenman)\n<li>Fixed missing material parameter for the Tiny Timber (community fix from Chickenman)\n<li>Fixed Disguise Kit / Engineer PDA menu closing when another player's PDA is removed (community fix from cappy)\n<li>Fixed inefficient lookup for item definitions by name (community fix from ficool2)\n<li>Fixed Permafrost, Sawtooth, Outpost, and Snowbank using the wrong images when voting between maps\n<li>Updated Ornamental Orb Unusual effect to fix snow particles on the floor showing up through players\n<li>Updated backpack icon for the Fancy Dress Uniform\n<li>Updated the Captain Kringle<ul>\n<li>Fixed rigging issues\n<li>Fixed some clipping issues</ul>\n<li>Updated the Jolly Jacket<ul>\n<li>Fixed clipping problems\n<li>Updated textures to fix blending issues\n<li>Updated backpack icon</ul>\n<li>Updated the Chimney Kickers<ul>\n<li>Updated rigging to fix a problem with the Demoman\n<li>Updated textures to fix blending issues\n<li>Updated backpack icon</ul>\n<li>Updated cp_outpost<ul>\n<li>Blocked a sightline around A\n<li>Adjusted routing around B\n<li>Fixed some stuck spots\n<li>Clipping and lighting improvements</ul>\n<li>Updated cp_metalworks<ul>\n<li>Added an updated navmesh. Bots should path properly out of the updated forward spawn. \n<li>Fixed engineers being able to build in certain forward spawns\n<li>Turned the collision off on certain pipes in the garage connector between middle and second\n<li>Adjusted certain ramps to not have gaps or collision issues</ul>\n<li>Updated pl_redwood<ul>\n<li>Fixed zipline sounds playing indefinitely in some cases\n<li>Fixed some unintended lines of sight\n<li>Visual fixes and adjustments</ul>\n</ul>",
-        "feedlabel": "TF2 Blog",
+        "url": "https://store.steampowered.com/news/299505/",
+        "is_external_url": false,
+        "author": "Valve",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Security and stability improvements<br><li>Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)<br><li>Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)<br><li>Fixed itemtest freezing the game when adding a cosmetic<br><li>Fixed The Freedom Staff's eagle not glowing when crit-boosted (community fix from Chickenman)<br><li>Fixed missing material parameter for the Tiny Timber (community fix from Chickenman)<br><li>Fixed Disguise Kit / Engineer PDA menu closing when another player's PDA is removed (community fix from cappy)<br><li>Fixed inefficient lookup for item definitions by name (community fix from ficool2)<br><li>Fixed Permafrost, Sawtooth, Outpost, and Snowbank using the wrong images when voting between maps<br><li>Updated Ornamental Orb Unusual effect to fix snow particles on the floor showing up through players<br><li>Updated backpack icon for the Fancy Dress Uniform<br><li>Updated the Captain Kringle<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed rigging issues<br><li>Fixed some clipping issues</ul><li>Updated the Jolly Jacket<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed clipping problems<br><li>Updated textures to fix blending issues<br><li>Updated backpack icon</ul><li>Updated the Chimney Kickers<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Updated rigging to fix a problem with the Demoman<br><li>Updated textures to fix blending issues<br><li>Updated backpack icon</ul><li>Updated cp_outpost<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Blocked a sightline around A<br><li>Adjusted routing around B<br><li>Fixed some stuck spots<br><li>Clipping and lighting improvements</ul><li>Updated cp_metalworks<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Added an updated navmesh. Bots should path properly out of the updated forward spawn. <br><li>Fixed engineers being able to build in certain forward spawns<br><li>Turned the collision off on certain pipes in the garage connector between middle and second<br><li>Adjusted certain ramps to not have gaps or collision issues</ul><li>Updated pl_redwood<ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed zipline sounds playing indefinitely in some cases<br><li>Fixed some unintended lines of sight<br><li>Visual fixes and adjustments</ul></ul>",
+        "feedlabel": "Product Update",
         "date": 1797385140,
-        "feedname": "tf2_blog",
+        "feedname": "steam_updates",
         "feed_type": 0,
         "appid": 440
       },
@@ -285,19 +311,6 @@
         "feedlabel": "Gamemag.ru",
         "date": 1796785140,
         "feedname": "Gamemag.ru",
-        "feed_type": 0,
-        "appid": 1085660
-      },
-      {
-        "gid": "1851095567593208",
-        "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851095567593208",
-        "is_external_url": true,
-        "author": "Lincoln Carpenter",
-        "contents": "<img src=\"https://cdn.mos.cms.futurecdn.net/aKsinAhHaPAXyLZ3PqPb6o-1920-80.jpg\"/><br><br>\n                This week, Bungie is releasing Marathon's <a href=\"https://www.pcgamer.com/games/fps/bungie-drops-gameplay-trailer-for-marathons-co-op-pve-roguelite-mode-and-swanky-new-social-space/\" target=\"_blank\">massive Symbiosis update</a> as an attempt to reorient its extraction shooter's trajectory with PvE and team deathmatch offerings. That substantial revision is emblematic of the greater course correction ongoing at the studio as it works to climb back from its nadir of studio mismanagement, repeated layoff waves, and the all-in gamble on Marathon's extraction-centric future...\n                <a href=\"https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/?utm_source=steam&utm_medium=referral\" target=\"_blank\">Read more.</a>",
-        "feedlabel": "PC Gamer",
-        "date": 1796768370,
-        "feedname": "PC Gamer",
         "feed_type": 0,
         "appid": 1085660
       },
@@ -407,19 +420,6 @@
           "ModAct_1878895840_1796417175_4",
           "mod_require_rereview"
         ]
-      },
-      {
-        "gid": "1849192144182423",
-        "title": "Forbes: Haven Studios понижена до команды поддержки Bungie",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1849192144182423",
-        "is_external_url": true,
-        "author": "Вадим Съедин",
-        "contents": "<img src=\"https://gamemag.ru/images/cache/News/News202098/7477350960-2_1390x600.webp\" alt=\"\"><p><strong>Haven Studios</strong> будет оказывать техническую поддержку студии <strong>Bungie</strong>. Об этом сообщил редактор<strong> Forbes </strong><em>Пол Тасси</em> со ссылкой на свои источники.</p>",
-        "feedlabel": "Gamemag.ru",
-        "date": 1794453777,
-        "feedname": "Gamemag.ru",
-        "feed_type": 0,
-        "appid": 1085660
       }
     ]
   }
