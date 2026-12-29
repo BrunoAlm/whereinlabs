@@ -6,6 +6,120 @@
   "category": [],
   "items": [
     {
+      "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/Marbles-on-Stream.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI.</p> <p><a href=\"https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "author": {
+        "$text": "Vikki Blake",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1798559530000,
+      "created": 1798559530000,
+      "category": [
+        "AI",
+        "Android",
+        "Free-to-play",
+        "iOS",
+        "Marbles on Stream",
+        "MMORPG",
+        "Multiplayer Competitive",
+        "Party",
+        "PC",
+        "Racing",
+        "Review bombs",
+        "Single Player",
+        "Third person"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Marbles-on-Stream.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Marbles-on-Stream.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
+      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>An actor who worked on <a href=\"https://www.eurogamer.net/gta-6-walkthrough\">GTA 6</a> is suing <a href=\"https://www.eurogamer.net/companies/rockstar-games\">Rockstar Games</a>, claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.</p> <p><a href=\"https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "author": {
+        "$text": "Vikki Blake",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1798557260000,
+      "created": 1798557260000,
+      "category": [
+        "Action Adventure",
+        "First person",
+        "Full product",
+        "Grand Theft Auto 6",
+        "Legal",
+        "Modern Day",
+        "motion capture",
+        "Multiplayer Competitive",
+        "Multiplayer Cooperative",
+        "Open World",
+        "PS5",
+        "Racing",
+        "Rockstar",
+        "Rockstar Games",
+        "Rockstar North",
+        "Shooter",
+        "Shooter: Third Person",
+        "Single Player",
+        "Take-Two Interactive",
+        "Third person",
+        "voice acting",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
+      "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-29-at-14.24.59.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games.</p> <p><a href=\"https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+      "author": {
+        "$text": "Vikki Blake",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1798554630000,
+      "created": 1798554630000,
+      "category": [
+        "Horror",
+        "Konami",
+        "remakes",
+        "Silent Hill Remake"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-29-at-14.24.59.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-29-at-14.24.59.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
       "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
       "description": "<img src=\"https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes.</p> <p><a href=\"https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy\">Read more</a></p>",
       "link": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
@@ -3902,128 +4016,6 @@
         "thumbnail": {
           "medium": "image",
           "url": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/HZOn39fbgAAQgzZ.jpeg?width=690&quality=85&format=jpg&auto=webp\" /> <p>We've been looking forward to Resident Evil Veronica's appearance on The Game Awards 2026 stage after the game was confirmed to be part of the show's line-up, and our expectations have been met.</p> <p><a href=\"https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
-      "author": {
-        "$text": "Sherif Saed",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796960730000,
-      "created": 1796960730000,
-      "category": [
-        "Capcom",
-        "First person",
-        "Horror",
-        "Nintendo Switch 2",
-        "PC",
-        "PS5",
-        "Resident Evil Veronica",
-        "Single Player",
-        "The Game Awards 2026",
-        "Third person",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/HZOn39fbgAAQgzZ.jpeg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/HZOn39fbgAAQgzZ.jpeg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Following its <a href=\"https://www.eurogamer.net/until-dawn-2-announced-ps5\">big Summer Game Fest unveiling</a> earlier this year, Sony's sun-kissed horror sequel Until Dawn 2 has shared fresh gameplay ahead of its 28th January arrival on PlayStation 5.</p> <p><a href=\"https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
-      "author": {
-        "$text": "Matt Wales",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796960620000,
-      "created": 1796960620000,
-      "category": [
-        "Action Adventure",
-        "Horror",
-        "PC",
-        "PS4",
-        "PS5",
-        "Single Player",
-        "Sony Computer Entertainment",
-        "Story Rich",
-        "Supermassive Games",
-        "The Game Awards 2026",
-        "Third person",
-        "Until Dawn",
-        "Until Dawn 2"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&quality=85&format=jpg&auto=webp\" /> <p>If you're a fan of CD Projekt Red's Cyberpunk series you're in for a treat. A new Cyberpunk TV project called Night City Stories has been revealed at The Game Awards 2026.</p> <p><a href=\"https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026",
-      "author": {
-        "$text": "Connor Makar",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796960160000,
-      "created": 1796960160000,
-      "category": [
-        "Action Adventure",
-        "CD Projekt",
-        "CD Projekt RED",
-        "Cyberpunk 2077",
-        "Cyberpunk 2077: Edgerunners",
-        "Cyberpunk: Night City Stories",
-        "First person",
-        "Mac",
-        "Nintendo Switch 2",
-        "Open World",
-        "PC",
-        "PS4",
-        "PS5",
-        "RPG",
-        "Science Fiction",
-        "Shooter",
-        "Single Player",
-        "Stadia",
-        "Story Rich",
-        "The Game Awards 2026",
-        "Third person",
-        "Xbox One",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&quality=85&format=jpg&auto=webp"
         }
       }
     }
