@@ -2,6 +2,19 @@
   "appnews": {
     "newsitems": [
       {
+        "gid": "1852363463777057",
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/21~12/27)",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777057",
+        "is_external_url": true,
+        "author": "[****] UZI",
+        "contents": "[img]{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png[/img]\n\n[h2][url=https://pubg.com/news/11554]Read the full announcement here![/url][/h2]",
+        "feedlabel": "Community Announcements",
+        "date": 1798614030,
+        "feedname": "steam_community_announcements",
+        "feed_type": 1,
+        "appid": 578080
+      },
+      {
         "gid": "1852363463761657",
         "title": "В Bungie назвали возвращение старого контента в Destiny 2 работой над ошибками, а не \"спасением\" игры",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463761657",
@@ -41,19 +54,6 @@
         "appid": 440
       },
       {
-        "gid": "1852363463756886",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1852363463756886",
-        "is_external_url": true,
-        "author": "",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>Fixed some map scripts not being able to read certain player information\n<li>Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)\n<li>Updated Boreal Maelstrom Unusual effect to fix an issue with the materials\n<li>Updated the Company Gift Unusual effect to fix visibility in bright areas\n<li>Updated the Smokey Sombrero to fix RED and BLU paint region inconsistencies\n<li>Updated the Captain Kringle to fix a problem with the rigging\n<li>Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jitter issues\n<li>Updated/Added some tournament medals\n</ul>",
-        "feedlabel": "TF2 Blog",
-        "date": 1798057320,
-        "feedname": "tf2_blog",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
         "gid": "1852363463756877",
         "title": "Team Fortress 2 Update Released",
         "url": "https://store.steampowered.com/news/300785/",
@@ -63,6 +63,19 @@
         "feedlabel": "Product Update",
         "date": 1798057320,
         "feedname": "steam_updates",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1852363463756886",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1852363463756886",
+        "is_external_url": true,
+        "author": "",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/>\n<ul>\n<li>Fixed some map scripts not being able to read certain player information\n<li>Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)\n<li>Updated Boreal Maelstrom Unusual effect to fix an issue with the materials\n<li>Updated the Company Gift Unusual effect to fix visibility in bright areas\n<li>Updated the Smokey Sombrero to fix RED and BLU paint region inconsistencies\n<li>Updated the Captain Kringle to fix a problem with the rigging\n<li>Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jitter issues\n<li>Updated/Added some tournament medals\n</ul>",
+        "feedlabel": "TF2 Blog",
+        "date": 1798057320,
+        "feedname": "tf2_blog",
         "feed_type": 0,
         "appid": 440
       },
@@ -261,19 +274,6 @@
         "feedname": "PlayGround.ru - официальная группа",
         "feed_type": 0,
         "appid": 730
-      },
-      {
-        "gid": "1851729137119819",
-        "title": "PGC 2026 Grand Finals Day 2 is LIVE!!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119819",
-        "is_external_url": true,
-        "author": "JBowlerr",
-        "contents": "[p align=\"start\"]Hello, PUBG Esports fans.[/p][p align=\"start\"]After an intense Qualifying Stage and Survival Stage, the 16 teams competing in the PGC 2026 Grand Finals have been confirmed.[/p][p align=\"start\"][img src=\"https://wstatic-prod-boc.krafton.com/common/news/20261207/C2Skc0sJ.png\" style=\"border-style: none; max-width: 100%; position: relative; display: block; float: none; margin: 5px auto; vertical-align: top;\"][/img][/p][p][/p][h3][b]PGC 2026 Grand Finals Teams[/b][/h3][list][*][p]Four Angry Men (4AM)[/p][/*][*][p]Divine (DN)[/p][/*][*][p]Geekay Esports (GK)[/p][/*][*][p]FULL SENSE (FS)[/p][/*][*][p]Godlike (GodL)[/p][/*][*][p]Twisted Minds (TWIS)[/p][/*][*][p]Sharper Esports (SP)[/p][/*][*][p]JD Gaming (JDG)[/p][/*][*][p]Virtus.pro (VP)[/p][/*][*][p]Falcons (FLC)[/p][/*][*][p]17Gaming (17)[/p][/*][*][p]Natus Vincere (NAVI)[/p][/*][*][p]DN SOOPers (DNS)[/p][/*][*][p]Made in Thailand (MiTH)[/p][/*][*][p]Anyone’s Legend (AL)[/p][/*][*][p]S2G Esports (S2G)[/p][/*][/list][p align=\"start\"] [/p][p align=\"start\"]After taking different paths to reach the final stage, these 16 teams are ready to compete for the championship.[/p][p align=\"start\"]Which team will be crowned the 2026 PUBG Esports Champion? Find out at the Grand Finals![/p][p align=\"start\"] [/p][h2][b]Schedule [/b][/h2][p]Tune in live to earn progress towards Drops![/p][list][*][p][b]Grand Finals Day 1 (December 11):[/b] 11:00 UTC[/p][/*][*][p][b]Grand Finals Day 2 (December 12):[/b] 11:00 UTC[/p][/*][*][p][b]Grand Finals Day 3 (December 13):[/b] 09:00 UTC[/p][/*][/list][p align=\"start\"] [/p][h2][b]Live Broadcast[/b][/h2][list][*][p][b]PUBG Esports Official Website[/b]: [/p][/*][/list][p][url=\"https://pubgesports.com/en\"]https://pubgesports.com/en[/url][/p][p][/p][list][*][p][b]YouTube[/b]: [/p][/*][/list][p][dynamiclink href=\"https://www.youtube.com/pubgesports\"][/dynamiclink][/p][p][/p][list][*][p][b]Twitch[/b]: [/p][/*][/list][p][dynamiclink href=\"https://www.twitch.tv/pubg\"][/dynamiclink][/p][p][/p][p align=\"start\"] [/p][p align=\"start\"][b]Be the #1. Own Your Grounds.[/b][/p]",
-        "feedlabel": "Community Announcements",
-        "date": 1797001764,
-        "feedname": "steam_community_announcements",
-        "feed_type": 1,
-        "appid": 578080
       },
       {
         "gid": "1851729137112196",
