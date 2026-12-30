@@ -41,19 +41,6 @@
         "appid": 440
       },
       {
-        "gid": "1852363463756877",
-        "title": "Team Fortress 2 Update Released",
-        "url": "https://store.steampowered.com/news/300785/",
-        "is_external_url": false,
-        "author": "Valve",
-        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed some map scripts not being able to read certain player information<br><li>Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)<br><li>Updated Boreal Maelstrom Unusual effect to fix an issue with the materials<br><li>Updated the Company Gift Unusual effect to fix visibility in bright areas<br><li>Updated the Smokey Sombrero to fix RED and BLU paint region inconsistencies<br><li>Updated the Captain Kringle to fix a problem with the rigging<br><li>Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jitter issues<br><li>Updated/Added some tournament medals<br></ul>",
-        "feedlabel": "Product Update",
-        "date": 1798057320,
-        "feedname": "steam_updates",
-        "feed_type": 0,
-        "appid": 440
-      },
-      {
         "gid": "1852363463756886",
         "title": "Team Fortress 2 Update Released",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/tf2_blog/1852363463756886",
@@ -63,6 +50,19 @@
         "feedlabel": "TF2 Blog",
         "date": 1798057320,
         "feedname": "tf2_blog",
+        "feed_type": 0,
+        "appid": 440
+      },
+      {
+        "gid": "1852363463756877",
+        "title": "Team Fortress 2 Update Released",
+        "url": "https://store.steampowered.com/news/300785/",
+        "is_external_url": false,
+        "author": "Valve",
+        "contents": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br/><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Fixed some map scripts not being able to read certain player information<br><li>Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)<br><li>Updated Boreal Maelstrom Unusual effect to fix an issue with the materials<br><li>Updated the Company Gift Unusual effect to fix visibility in bright areas<br><li>Updated the Smokey Sombrero to fix RED and BLU paint region inconsistencies<br><li>Updated the Captain Kringle to fix a problem with the rigging<br><li>Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jitter issues<br><li>Updated/Added some tournament medals<br></ul>",
+        "feedlabel": "Product Update",
+        "date": 1798057320,
+        "feedname": "steam_updates",
         "feed_type": 0,
         "appid": 440
       },
