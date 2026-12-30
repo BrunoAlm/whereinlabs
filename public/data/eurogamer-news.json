@@ -6,6 +6,198 @@
   "category": [],
   "items": [
     {
+      "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/warhammer-40k-dark-heresy_rowA3Iz.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks.</p> <p><a href=\"https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "author": {
+        "$text": "Vikki Blake",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1798650770000,
+      "created": 1798650770000,
+      "category": [
+        "Action Adventure",
+        "Bird view / Isometric",
+        "delay",
+        "Indie",
+        "Mac",
+        "Multiplayer Competitive",
+        "Multiplayer Cooperative",
+        "Nintendo Switch 2",
+        "Owlcat Games",
+        "PC",
+        "PS5",
+        "RPG",
+        "RPG: Turn-based",
+        "Single Player",
+        "Strategy",
+        "Strategy: Turn-Based Strategy",
+        "Warhammer 40,000: Dark Heresy",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/warhammer-40k-dark-heresy_rowA3Iz.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/warhammer-40k-dark-heresy_rowA3Iz.jpg?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
+      "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/PS5_on-blue-background.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out.</p> <p><a href=\"https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+      "author": {
+        "$text": "Vikki Blake",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1798647260000,
+      "created": 1798647260000,
+      "category": [
+        "AI",
+        "privacy",
+        "PS4",
+        "PS5",
+        "Sony PlayStation"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/PS5_on-blue-background.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/PS5_on-blue-background.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
+      "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "description": "<img src=\"https://assetsio.gnwcdn.com/Screenshot-2026-12-30-at-14.44.12.png?width=690&quality=85&format=jpg&auto=webp\" /> <p>Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games.</p> <p><a href=\"https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers\">Read more</a></p>",
+      "link": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "author": {
+        "$text": "Vikki Blake",
+        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
+      },
+      "published": 1798642900000,
+      "created": 1798642900000,
+      "category": [
+        "505 Games",
+        "Action Adventure",
+        "Android",
+        "Apex Legends",
+        "Arcade",
+        "Bird view / Isometric",
+        "Blockbuster",
+        "Bluehole Studio",
+        "Capcom",
+        "CD Projekt RED",
+        "Codeglue",
+        "ConcernedApe",
+        "Counter-Strike 2",
+        "Crimson Desert",
+        "Cyberpunk 2077: Phantom Liberty",
+        "Dota 2",
+        "Electronic Arts",
+        "Engine Software",
+        "eSports relevant",
+        "Fighting",
+        "First person",
+        "Forza Horizon 6",
+        "Free-to-play",
+        "Grand Theft Auto V",
+        "Headup Games",
+        "Horror",
+        "Indie",
+        "iOS",
+        "Krafton",
+        "Landfall Games",
+        "Life Simulation",
+        "Mac",
+        "Marvel Games",
+        "Marvel Rivals",
+        "Meccha Chameleon",
+        "Military",
+        "MMORPG",
+        "MOBA",
+        "Multiplayer Competitive",
+        "Multiplayer Cooperative",
+        "Netease Games",
+        "Nintendo 3DS",
+        "Nintendo Switch",
+        "Nintendo Switch 2",
+        "Nintendo Wii U",
+        "Party",
+        "PC",
+        "Peak",
+        "Pearl Abyss",
+        "Platformer",
+        "Playerunknown's Battlegrounds",
+        "Playground Games",
+        "PlayStation Vita",
+        "PS3",
+        "PS4",
+        "PS5",
+        "Puzzle",
+        "R.E.P.O.",
+        "Racing",
+        "Racing Arcade",
+        "Re-Logic",
+        "Resident Evil Requiem",
+        "Respawn Entertainment",
+        "Rockstar Games",
+        "Rockstar North",
+        "RPG",
+        "Sandbox",
+        "Semiwork",
+        "Shooter",
+        "Side view",
+        "Simulation",
+        "Single Player",
+        "Sports",
+        "Stadia",
+        "Stardew Valley",
+        "Stealth",
+        "Story Rich",
+        "Strategy",
+        "Subnautica 2",
+        "Take-Two Interactive",
+        "Team17",
+        "Terraria",
+        "Third person",
+        "Unknown Worlds",
+        "Valve",
+        "Valve Corporation",
+        "Valve Software",
+        "Wardogs",
+        "Windows Phone",
+        "Xbox",
+        "Xbox 360",
+        "Xbox Game Studios",
+        "Xbox One",
+        "Xbox Series X/S"
+      ],
+      "enclosures": [
+        {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-30-at-14.44.12.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      ],
+      "media": {
+        "thumbnail": {
+          "medium": "image",
+          "url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-30-at-14.44.12.png?width=690&quality=85&format=jpg&auto=webp"
+        }
+      }
+    },
+    {
       "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
       "description": "<img src=\"https://assetsio.gnwcdn.com/Marbles-on-Stream.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI.</p> <p><a href=\"https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds\">Read more</a></p>",
       "link": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
@@ -3908,114 +4100,6 @@
         "thumbnail": {
           "medium": "image",
           "url": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>The internet's most-wanted remake/remaster/revival is really, finally, real. Activision announced \"a modern take\" on The Simpsons: Hit & Run at last night's <a href=\"https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026\">The Game Awards</a> show.</p> <p><a href=\"https://www.eurogamer.net/simpsons-hit-and-run-remake-activision\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
-      "author": {
-        "$text": "Kaan Serin",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796978080000,
-      "created": 1796978080000,
-      "category": [
-        "Action Adventure",
-        "Multiplayer Competitive",
-        "Nintendo GameCube",
-        "PC",
-        "Platformer",
-        "PS2",
-        "Racing",
-        "Radical Entertainment",
-        "Single Player",
-        "The Simpsons: Hit & Run",
-        "Third person",
-        "Vivendi Games",
-        "Xbox"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Injustice 3 is real and it's coming April 2027",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp\" /> <p>NetherRealm has officially unveiled Injustice 3 to the world at The Game Awards 2026 showcase. The DC superhero fighting game is a direct sequel to 2017's <a href=\"https://www.eurogamer.net/games/injustice-2\">Injustice 2</a>, continuing the story of a Superman gone rogue and establishing a Fascist regime.</p> <p><a href=\"https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
-      "author": {
-        "$text": "Sherif Saed",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796961490000,
-      "created": 1796961490000,
-      "category": [
-        "Fighting",
-        "Injustice 3",
-        "Multiplayer Competitive",
-        "NetherRealm Studios",
-        "PS5",
-        "Side view",
-        "Single Player",
-        "The Game Awards 2026",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      }
-    },
-    {
-      "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-      "description": "<img src=\"https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p>Today, at The Game Awards 2026, Atlus revealed a tiny bit more information about Persona 6. During the show, we saw the in-house musicians for the event perform some of the first music from the game and - in a brief glimpse on-stream - our first look at the protagonist for the title.</p> <p><a href=\"https://www.eurogamer.net/persona-6-game-awards-2026\">Read more</a></p>",
-      "link": "https://www.eurogamer.net/persona-6-game-awards-2026",
-      "author": {
-        "$text": "Dom Peppiatt",
-        "xmlns:dc": "http://purl.org/dc/elements/1.1/"
-      },
-      "published": 1796961250000,
-      "created": 1796961250000,
-      "category": [
-        "Atlus",
-        "Nintendo Switch 2",
-        "PC",
-        "Persona 6",
-        "PS5",
-        "RPG",
-        "RPG: Turn-based",
-        "SEGA",
-        "Single Player",
-        "Third person",
-        "Xbox Series X/S"
-      ],
-      "enclosures": [
-        {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp"
-        }
-      ],
-      "media": {
-        "thumbnail": {
-          "medium": "image",
-          "url": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp"
         }
       }
     }
